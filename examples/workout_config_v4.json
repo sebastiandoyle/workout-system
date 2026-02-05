@@ -1,0 +1,158 @@
+{
+  "name": "Quick Test v4",
+  "bpm": 132,
+  "audio_settings": {
+    "voice": "Samantha",
+    "voice_rate": 155,
+    "beat_volume": 0.45,
+    "tone_volume": 0.5,
+    "hihat_volume": 0.3
+  },
+  "sections": [
+    {
+      "type": "intro",
+      "duration_beats": 24,
+      "elements": [
+        {"beat": 0, "type": "voice", "text": "Welcome to your workout."},
+        {"beat": 6, "type": "voice", "text": "Today we have 3 exercises. Push-ups, squats, and a plank hold."},
+        {"beat": 16, "type": "voice", "text": "Take a moment to warm up. Roll your shoulders. Shake out your arms."},
+        {"beat": 22, "type": "voice", "text": "Ready? Let's begin."}
+      ]
+    },
+    {
+      "type": "exercise",
+      "name": "Push-ups",
+      "exercise_number": 1,
+      "total_exercises": 3,
+      "reps": 5,
+      "phases": [
+        {"name": "down", "beats": 4, "tone_freq": 200, "voice_cue": "Down"},
+        {"name": "up", "beats": 2, "tone_freq": 400, "voice_cue": "Up"},
+        {"name": "hold", "beats": 2, "tone_freq": 0, "voice_cue": ""}
+      ],
+      "intro": {
+        "duration_beats": 24,
+        "elements": [
+          {"beat": 0, "type": "voice", "text": "Exercise 1 of 3. Push-ups."},
+          {"beat": 6, "type": "voice", "text": "Get into position. Hands shoulder-width apart. Core tight."},
+          {"beat": 14, "type": "voice", "text": "Breathe in on the way down. Out on the way up."},
+          {"beat": 20, "type": "voice", "text": "3"},
+          {"beat": 21, "type": "voice", "text": "2"},
+          {"beat": 22, "type": "voice", "text": "1"},
+          {"beat": 23, "type": "voice", "text": "Go!"}
+        ]
+      },
+      "form_cues": [
+        {"at_rep": 3, "text": "Halfway there!"},
+        {"at_rep": 5, "text": "Last one!"}
+      ],
+      "outro": {
+        "duration_beats": 8,
+        "elements": [
+          {"beat": 0, "type": "voice", "text": "Nice work! Push-ups complete."}
+        ]
+      }
+    },
+    {
+      "type": "rest",
+      "duration_beats": 44,
+      "elements": [
+        {"beat": 0, "type": "voice", "text": "Rest. Take 20 seconds."},
+        {"beat": 8, "type": "voice", "text": "Shake out your arms. Deep breaths."},
+        {"beat": 20, "type": "voice", "text": "Your muscles are recovering. Let your heart rate settle."},
+        {"beat": 33, "type": "voice", "text": "10 seconds. Get ready for squats."},
+        {"beat": 42, "type": "voice", "text": "Here we go."}
+      ]
+    },
+    {
+      "type": "exercise",
+      "name": "Squats",
+      "exercise_number": 2,
+      "total_exercises": 3,
+      "reps": 5,
+      "phases": [
+        {"name": "down", "beats": 4, "tone_freq": 200, "voice_cue": "Down"},
+        {"name": "up", "beats": 2, "tone_freq": 400, "voice_cue": "Up"},
+        {"name": "hold", "beats": 2, "tone_freq": 0, "voice_cue": ""}
+      ],
+      "intro": {
+        "duration_beats": 24,
+        "elements": [
+          {"beat": 0, "type": "voice", "text": "Exercise 2 of 3. Squats."},
+          {"beat": 6, "type": "voice", "text": "Feet shoulder-width apart. Toes slightly out."},
+          {"beat": 12, "type": "voice", "text": "Sit back like there's a chair behind you. Keep your chest up."},
+          {"beat": 20, "type": "voice", "text": "3"},
+          {"beat": 21, "type": "voice", "text": "2"},
+          {"beat": 22, "type": "voice", "text": "1"},
+          {"beat": 23, "type": "voice", "text": "Go!"}
+        ]
+      },
+      "form_cues": [
+        {"at_rep": 3, "text": "Halfway!"},
+        {"at_rep": 5, "text": "Final rep!"}
+      ],
+      "outro": {
+        "duration_beats": 8,
+        "elements": [
+          {"beat": 0, "type": "voice", "text": "Excellent! Squats done."}
+        ]
+      }
+    },
+    {
+      "type": "rest",
+      "duration_beats": 44,
+      "elements": [
+        {"beat": 0, "type": "voice", "text": "Rest. 20 seconds."},
+        {"beat": 8, "type": "voice", "text": "One exercise left. You're almost there."},
+        {"beat": 20, "type": "voice", "text": "Squats work your largest muscle groups. Great for building strength."},
+        {"beat": 33, "type": "voice", "text": "10 seconds. Plank is next."},
+        {"beat": 42, "type": "voice", "text": "Let's finish strong."}
+      ]
+    },
+    {
+      "type": "exercise",
+      "name": "Plank",
+      "exercise_number": 3,
+      "total_exercises": 3,
+      "hold_beats": 44,
+      "phases": [{"name": "hold", "tone_freq": 300}],
+      "intro": {
+        "duration_beats": 20,
+        "elements": [
+          {"beat": 0, "type": "voice", "text": "Final exercise. Plank."},
+          {"beat": 5, "type": "voice", "text": "Forearms on the ground. Body in a straight line. Breathe steadily."},
+          {"beat": 14, "type": "voice", "text": "We're holding for 20 seconds."},
+          {"beat": 16, "type": "voice", "text": "3"},
+          {"beat": 17, "type": "voice", "text": "2"},
+          {"beat": 18, "type": "voice", "text": "1"},
+          {"beat": 19, "type": "voice", "text": "Hold!"}
+        ]
+      },
+      "time_calls": [
+        {"at_beat": 11, "text": "5 seconds in. Stay strong."},
+        {"at_beat": 22, "text": "10 seconds. Halfway!"},
+        {"at_beat": 33, "text": "15 seconds. Almost there!"},
+        {"at_beat": 42, "text": "3 more seconds!"},
+        {"at_beat": 44, "text": "And release!"}
+      ],
+      "outro": {
+        "duration_beats": 8,
+        "elements": [
+          {"beat": 2, "type": "voice", "text": "Amazing! All exercises complete."}
+        ]
+      }
+    },
+    {
+      "type": "cooldown",
+      "duration_beats": 44,
+      "elements": [
+        {"beat": 0, "type": "voice", "text": "Cooldown. Let's stretch it out."},
+        {"beat": 8, "type": "voice", "text": "Stand tall. Reach your arms up high."},
+        {"beat": 16, "type": "voice", "text": "And fold forward. Let your head hang loose."},
+        {"beat": 26, "type": "voice", "text": "Slowly roll back up."},
+        {"beat": 34, "type": "voice", "text": "You just completed a full workout. Come back tomorrow and you'll be stronger."},
+        {"beat": 42, "type": "voice", "text": "Great work today!"}
+      ]
+    }
+  ]
+}

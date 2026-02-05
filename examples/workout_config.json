@@ -1,0 +1,54 @@
+{
+  "name": "Quick Bodyweight Test",
+  "sections": [
+    {
+      "type": "intro",
+      "duration_sec": 15,
+      "script": "Let's go. Quick bodyweight circuit. Three exercises. Here we go."
+    },
+    {
+      "type": "exercise",
+      "name": "Pushups",
+      "sets": 1,
+      "reps": 5,
+      "phases": ["down", "up"],
+      "phase_durations_sec": [2, 1],
+      "intro_script": "Push-ups. Get into position. Core tight.",
+      "breathing": "Inhale down, exhale up"
+    },
+    {
+      "type": "rest",
+      "duration_sec": 15,
+      "script": "Rest. Shake it out. Deep breaths."
+    },
+    {
+      "type": "exercise",
+      "name": "Squats",
+      "sets": 1,
+      "reps": 5,
+      "phases": ["down", "up"],
+      "phase_durations_sec": [2, 1],
+      "intro_script": "Squats. Feet shoulder-width.",
+      "breathing": "Inhale down, exhale up"
+    },
+    {
+      "type": "rest",
+      "duration_sec": 15,
+      "script": "Rest. You're doing great."
+    },
+    {
+      "type": "exercise",
+      "name": "Plank",
+      "sets": 1,
+      "hold_duration_sec": 20,
+      "phases": ["hold"],
+      "intro_script": "Plank. Hold it steady.",
+      "time_calls_sec": [10, 20]
+    },
+    {
+      "type": "cooldown",
+      "duration_sec": 15,
+      "script": "Done. Great work today. See you next time."
+    }
+  ]
+}

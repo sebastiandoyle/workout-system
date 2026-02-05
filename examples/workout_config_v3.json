@@ -1,0 +1,106 @@
+{
+  "name": "Quick Test v3",
+  "bpm": 132,
+  "audio_settings": {
+    "voice": "Samantha",
+    "voice_rate": 155,
+    "beat_volume": 0.45,
+    "tone_volume": 0.5
+  },
+  "sections": [
+    {
+      "type": "intro",
+      "duration_beats": 16,
+      "elements": [
+        {"beat": 0, "type": "voice", "text": "Quick workout. 3 exercises. Let's go."}
+      ]
+    },
+    {
+      "type": "exercise",
+      "name": "Push-ups",
+      "exercise_number": 1,
+      "total_exercises": 3,
+      "reps": 5,
+      "phases": [
+        {"name": "down", "beats": 4, "tone_freq": 200, "voice_cue": "Down"},
+        {"name": "up", "beats": 2, "tone_freq": 400, "voice_cue": "Up"}
+      ],
+      "intro": {
+        "duration_beats": 8,
+        "elements": [
+          {"beat": 0, "type": "voice", "text": "Exercise 1 of 3. Push-ups. Here we go!"}
+        ]
+      },
+      "form_cues": [
+        {"at_rep": 3, "text": "Halfway!"},
+        {"at_rep": 5, "text": "Last one!"}
+      ],
+      "outro": {"duration_beats": 4, "elements": [{"beat": 0, "type": "voice", "text": "Nice!"}]}
+    },
+    {
+      "type": "rest",
+      "duration_beats": 33,
+      "elements": [
+        {"beat": 0, "type": "voice", "text": "Rest. 15 seconds."},
+        {"beat": 22, "type": "voice", "text": "Squats next. Get ready."}
+      ]
+    },
+    {
+      "type": "exercise",
+      "name": "Squats",
+      "exercise_number": 2,
+      "total_exercises": 3,
+      "reps": 5,
+      "phases": [
+        {"name": "down", "beats": 4, "tone_freq": 200, "voice_cue": "Down"},
+        {"name": "up", "beats": 2, "tone_freq": 400, "voice_cue": "Up"}
+      ],
+      "intro": {
+        "duration_beats": 8,
+        "elements": [
+          {"beat": 0, "type": "voice", "text": "Exercise 2 of 3. Squats. Let's go!"}
+        ]
+      },
+      "form_cues": [
+        {"at_rep": 3, "text": "Halfway!"},
+        {"at_rep": 5, "text": "Final rep!"}
+      ],
+      "outro": {"duration_beats": 4, "elements": [{"beat": 0, "type": "voice", "text": "Excellent!"}]}
+    },
+    {
+      "type": "rest",
+      "duration_beats": 33,
+      "elements": [
+        {"beat": 0, "type": "voice", "text": "Rest. One exercise left."},
+        {"beat": 22, "type": "voice", "text": "Plank time. Get ready."}
+      ]
+    },
+    {
+      "type": "exercise",
+      "name": "Plank",
+      "exercise_number": 3,
+      "total_exercises": 3,
+      "hold_beats": 44,
+      "phases": [{"name": "hold", "tone_freq": 300}],
+      "intro": {
+        "duration_beats": 8,
+        "elements": [
+          {"beat": 0, "type": "voice", "text": "Final exercise. Plank. Hold!"}
+        ]
+      },
+      "time_calls": [
+        {"at_beat": 22, "text": "10 seconds. Halfway!"},
+        {"at_beat": 40, "text": "Almost there!"},
+        {"at_beat": 44, "text": "Release!"}
+      ],
+      "outro": {"duration_beats": 4, "elements": [{"beat": 0, "type": "voice", "text": "You did it!"}]}
+    },
+    {
+      "type": "cooldown",
+      "duration_beats": 22,
+      "elements": [
+        {"beat": 0, "type": "voice", "text": "Done! Great work today. See you next time."}
+      ]
+    }
+  ]
+}
