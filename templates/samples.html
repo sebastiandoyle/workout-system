@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sound Sample Board</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #0a0a0a;
+            color: #fff;
+        }
+        h1 { color: #ff0066; margin-bottom: 10px; }
+        p.subtitle { color: #888; margin-top: 0; margin-bottom: 30px; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+        }
+
+        .sample-card {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            border: 2px solid #333;
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+        .sample-card:hover {
+            border-color: #ff0066;
+            transform: scale(1.02);
+        }
+        .sample-card.playing {
+            border-color: #00ff88;
+            box-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+        }
+        .sample-card.selected {
+            background: linear-gradient(135deg, #1a2e1a 0%, #163e16 100%);
+            border-color: #00ff88;
+        }
+
+        .sample-num {
+            font-size: 32px;
+            font-weight: bold;
+            color: #ff0066;
+            margin-bottom: 5px;
+        }
+        .sample-name {
+            font-size: 14px;
+            font-weight: bold;
+            color: #fff;
+            margin-bottom: 8px;
+        }
+        .sample-desc {
+            font-size: 11px;
+            color: #888;
+            line-height: 1.4;
+        }
+
+        .controls {
+            margin-top: 30px;
+            padding: 20px;
+            background: #1a1a1a;
+            border-radius: 12px;
+            text-align: center;
+        }
+        .controls h3 {
+            margin: 0 0 15px 0;
+            color: #00ff88;
+        }
+        .selected-list {
+            color: #ccc;
+            margin-bottom: 15px;
+            min-height: 24px;
+        }
+
+        button.action {
+            padding: 12px 30px;
+            font-size: 16px;
+            font-weight: bold;
+            background: #ff0066;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        button.action:hover { background: #cc0052; }
+        button.action.secondary {
+            background: #333;
+        }
+        button.action.secondary:hover { background: #444; }
+
+        .instructions {
+            margin-top: 20px;
+            padding: 15px;
+            background: #1a1a1a;
+            border-radius: 8px;
+            font-size: 13px;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+    <h1>Industrial Techno Sample Board</h1>
+    <p class="subtitle">Click to play samples. Click again to select for your workout generator.</p>
+
+    <div class="grid">
+        <div class="sample-card" data-sample="01_gabber_kick" onclick="toggleSample(this)">
+            <div class="sample-num">01</div>
+            <div class="sample-name">Gabber Kick</div>
+            <div class="sample-desc">Heavy distorted kick with pitch bend. Classic hardcore sound.</div>
+        </div>
+
+        <div class="sample-card" data-sample="02_noise_burst" onclick="toggleSample(this)">
+            <div class="sample-num">02</div>
+            <div class="sample-name">Noise Burst</div>
+            <div class="sample-desc">Short harsh noise hit. Industrial texture.</div>
+        </div>
+
+        <div class="sample-card" data-sample="03_acid_bass" onclick="toggleSample(this)">
+            <div class="sample-num">03</div>
+            <div class="sample-name">Acid Bass</div>
+            <div class="sample-desc">303-style squelchy sawtooth bass. Rave classic.</div>
+        </div>
+
+        <div class="sample-card" data-sample="04_metallic_hit" onclick="toggleSample(this)">
+            <div class="sample-num">04</div>
+            <div class="sample-name">Metallic Hit</div>
+            <div class="sample-desc">Harsh metallic percussion. Industrial edge.</div>
+        </div>
+
+        <div class="sample-card" data-sample="05_sub_drop" onclick="toggleSample(this)">
+            <div class="sample-num">05</div>
+            <div class="sample-name">Sub Drop</div>
+            <div class="sample-desc">Deep bass drop with pitch sweep. Heavy impact.</div>
+        </div>
+
+        <div class="sample-card" data-sample="06_rave_stab" onclick="toggleSample(this)">
+            <div class="sample-num">06</div>
+            <div class="sample-name">Rave Stab</div>
+            <div class="sample-desc">Hoover-style chorused stab. 90s rave energy.</div>
+        </div>
+
+        <div class="sample-card" data-sample="07_distorted_clap" onclick="toggleSample(this)">
+            <div class="sample-num">07</div>
+            <div class="sample-name">Distorted Clap</div>
+            <div class="sample-desc">Harsh industrial clap with reverb tail.</div>
+        </div>
+
+        <div class="sample-card" data-sample="08_harsh_synth" onclick="toggleSample(this)">
+            <div class="sample-num">08</div>
+            <div class="sample-name">Harsh Synth</div>
+            <div class="sample-desc">Aggressive detuned square waves. Raw power.</div>
+        </div>
+
+        <div class="sample-card" data-sample="09_riser" onclick="toggleSample(this)">
+            <div class="sample-num">09</div>
+            <div class="sample-name">Riser</div>
+            <div class="sample-desc">White noise tension builder. Build-up energy.</div>
+        </div>
+
+        <div class="sample-card" data-sample="10_donk" onclick="toggleSample(this)">
+            <div class="sample-num">10</div>
+            <div class="sample-name">Donk</div>
+            <div class="sample-desc">Bouncy hard bass hit with pitch up. UK hardcore.</div>
+        </div>
+
+        <div class="sample-card" data-sample="11_snare_reverb" onclick="toggleSample(this)">
+            <div class="sample-num">11</div>
+            <div class="sample-name">Snare Reverb</div>
+            <div class="sample-desc">Industrial snare with massive reverb tail.</div>
+        </div>
+
+        <div class="sample-card" data-sample="12_pulse_bass" onclick="toggleSample(this)">
+            <div class="sample-num">12</div>
+            <div class="sample-name">Pulse Bass</div>
+            <div class="sample-desc">Rhythmic tremolo bass. Hypnotic pulse.</div>
+        </div>
+    </div>
+
+    <div class="controls">
+        <h3>Selected Samples</h3>
+        <div class="selected-list" id="selectedList">None selected - click samples to select</div>
+        <button class="action secondary" onclick="playAll()">Play All Selected</button>
+        <button class="action secondary" onclick="clearSelection()">Clear Selection</button>
+    </div>
+
+    <div class="instructions">
+        <strong>How to use:</strong> Click a sample card to hear it. Double-click to select/deselect it for your workout.
+        Tell me which numbers you like (e.g., "I like 1, 3, 7, and 10") and I'll integrate them into the workout generator.
+    </div>
+
+    <script>
+        let currentAudio = null;
+        let selected = new Set();
+
+        function toggleSample(card) {
+            const sample = card.dataset.sample;
+
+            // Play the sample
+            if (currentAudio) {
+                currentAudio.pause();
+                document.querySelectorAll('.sample-card').forEach(c => c.classList.remove('playing'));
+            }
+
+            currentAudio = new Audio('/samples/' + sample + '.wav');
+            card.classList.add('playing');
+            currentAudio.play();
+            currentAudio.onended = () => card.classList.remove('playing');
+        }
+
+        document.querySelectorAll('.sample-card').forEach(card => {
+            card.addEventListener('dblclick', () => {
+                const sample = card.dataset.sample;
+                if (selected.has(sample)) {
+                    selected.delete(sample);
+                    card.classList.remove('selected');
+                } else {
+                    selected.add(sample);
+                    card.classList.add('selected');
+                }
+                updateSelectedList();
+            });
+        });
+
+        function updateSelectedList() {
+            const list = document.getElementById('selectedList');
+            if (selected.size === 0) {
+                list.textContent = 'None selected - double-click samples to select';
+            } else {
+                const names = Array.from(selected).map(s => {
+                    const card = document.querySelector(`[data-sample="${s}"]`);
+                    return card.querySelector('.sample-name').textContent;
+                });
+                list.textContent = names.join(', ');
+            }
+        }
+
+        function playAll() {
+            if (selected.size === 0) return;
+            const samples = Array.from(selected);
+            let i = 0;
+
+            function playNext() {
+                if (i >= samples.length) return;
+                const card = document.querySelector(`[data-sample="${samples[i]}"]`);
+                toggleSample(card);
+                currentAudio.onended = () => {
+                    card.classList.remove('playing');
+                    i++;
+                    setTimeout(playNext, 300);
+                };
+            }
+            playNext();
+        }
+
+        function clearSelection() {
+            selected.clear();
+            document.querySelectorAll('.sample-card').forEach(c => c.classList.remove('selected'));
+            updateSelectedList();
+        }
+    </script>
+</body>
+</html>

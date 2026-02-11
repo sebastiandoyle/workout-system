@@ -1,0 +1,2726 @@
+{
+  "id": "7aee6740",
+  "created_at": "2026-02-05T21:15:01.435117",
+  "questionnaire": {
+    "goal": "build_muscle",
+    "experience": "advanced",
+    "days_per_week": 6,
+    "equipment": "home_dumbbells",
+    "duration_weeks": 12,
+    "notes": ""
+  },
+  "macrocycle": {
+    "name": "12-Week Advanced Aesthetics Hypertrophy Program (Home Dumbbells)",
+    "duration_weeks": 12,
+    "goal": "Build muscle size and improve aesthetics"
+  },
+  "mesocycles": [
+    {
+      "name": "Accumulation I",
+      "phase_type": "accumulation",
+      "focus": "Hypertrophy base - high volume, mind-muscle connection, work capacity",
+      "weeks": [
+        1,
+        2,
+        3
+      ],
+      "intensity_range": "65-75%",
+      "rep_range": "8-12",
+      "rest_seconds": "60-90",
+      "description": "High volume dumbbell hypertrophy to build baseline volume tolerance and improve movement quality."
+    },
+    {
+      "name": "Deload I",
+      "phase_type": "deload",
+      "focus": "Fatigue reduction - maintain patterning, reduce volume",
+      "weeks": [
+        4
+      ],
+      "intensity_range": "50-60%",
+      "rep_range": "8-12",
+      "rest_seconds": "60",
+      "description": "Very low volume to dissipate fatigue while keeping technique sharp."
+    },
+    {
+      "name": "Intensification I",
+      "phase_type": "intensification",
+      "focus": "Higher load hypertrophy - moderate volume, strength-biased sets",
+      "weeks": [
+        5,
+        6,
+        7
+      ],
+      "intensity_range": "75-85%",
+      "rep_range": "5-8",
+      "rest_seconds": "120-180",
+      "description": "Heavier dumbbell work with longer rests; focus on progressive overload and high-quality reps."
+    },
+    {
+      "name": "Deload II",
+      "phase_type": "deload",
+      "focus": "Fatigue reduction - prepare for realization",
+      "weeks": [
+        8
+      ],
+      "intensity_range": "50-60%",
+      "rep_range": "8-12",
+      "rest_seconds": "60",
+      "description": "Reduce sets and keep reps smooth; stop well shy of failure."
+    },
+    {
+      "name": "Realization",
+      "phase_type": "realization",
+      "focus": "Peak tension - low volume, heavy sets, performance focus",
+      "weeks": [
+        9,
+        10,
+        11
+      ],
+      "intensity_range": "85-95%",
+      "rep_range": "3-5",
+      "rest_seconds": "180-300",
+      "description": "Low volume, high tension. Use the heaviest dumbbells available; employ unilateral work, pauses, and slower eccentrics if load is limited."
+    },
+    {
+      "name": "Deload III / Resensitization",
+      "phase_type": "deload",
+      "focus": "Recovery and resensitization for next cycle",
+      "weeks": [
+        12
+      ],
+      "intensity_range": "50-60%",
+      "rep_range": "8-12",
+      "rest_seconds": "60",
+      "description": "Very low volume full-body maintenance; prioritize recovery, mobility, and perfect form."
+    }
+  ],
+  "microcycles": [
+    {
+      "week_number": 1,
+      "mesocycle_index": 0,
+      "theme": "Accumulation - Establish volume and exercise groove",
+      "days": [
+        {
+          "day_number": 1,
+          "type": "training",
+          "name": "Upper A (Chest/Back Emphasis)",
+          "focus": "Chest and back hypertrophy",
+          "exercises": [
+            {
+              "name": "Dumbbell Bench Press",
+              "sets": 4,
+              "reps": "8-12",
+              "notes": "RIR 2-3; 2-3s eccentric; neutral grip if shoulders prefer"
+            },
+            {
+              "name": "One-Arm Dumbbell Row",
+              "sets": 4,
+              "reps": "8-12/side",
+              "notes": "RIR 2; pause 1s at top; avoid torso rotation"
+            },
+            {
+              "name": "Incline Dumbbell Press (bench or floor incline if possible)",
+              "sets": 3,
+              "reps": "8-12",
+              "notes": "RIR 2-3; stretch-focused bottom position"
+            },
+            {
+              "name": "Dumbbell Pullover",
+              "sets": 3,
+              "reps": "10-12",
+              "notes": "RIR 2-3; keep ribs down; lat/serratus focus"
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 4,
+              "reps": "10-12",
+              "notes": "RIR 1-2; slight lean; control top"
+            },
+            {
+              "name": "Dumbbell Skull Crusher (floor or bench)",
+              "sets": 3,
+              "reps": "10-12",
+              "notes": "RIR 2; elbows stable"
+            }
+          ],
+          "estimated_duration_mins": 70
+        },
+        {
+          "day_number": 2,
+          "type": "training",
+          "name": "Lower A (Quads/Calves)",
+          "focus": "Quad-dominant legs + calves",
+          "exercises": [
+            {
+              "name": "Goblet Squat",
+              "sets": 5,
+              "reps": "8-12",
+              "notes": "RIR 2; 2s pause in the bottom if load is limited"
+            },
+            {
+              "name": "Bulgarian Split Squat",
+              "sets": 4,
+              "reps": "8-12/side",
+              "notes": "RIR 1-2; slight forward torso; full depth"
+            },
+            {
+              "name": "Dumbbell Romanian Deadlift",
+              "sets": 3,
+              "reps": "10-12",
+              "notes": "RIR 2-3; stretch hamstrings; neutral spine"
+            },
+            {
+              "name": "Dumbbell Standing Calf Raise",
+              "sets": 5,
+              "reps": "10-12",
+              "notes": "RIR 1-2; 1s pause at top and bottom"
+            },
+            {
+              "name": "Weighted Crunch (DB on chest)",
+              "sets": 3,
+              "reps": "10-12",
+              "notes": "RIR 2; slow and controlled"
+            }
+          ],
+          "estimated_duration_mins": 70
+        },
+        {
+          "day_number": 3,
+          "type": "rest",
+          "name": "Rest / Mobility",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 4,
+          "type": "training",
+          "name": "Upper B (Back/Delts Emphasis)",
+          "focus": "Back, rear delts, shoulders",
+          "exercises": [
+            {
+              "name": "Chest-Supported Dumbbell Row (bench) or Bent-Over DB Row",
+              "sets": 4,
+              "reps": "8-12",
+              "notes": "RIR 2; squeeze mid-back; avoid shrugging"
+            },
+            {
+              "name": "Dumbbell Overhead Press",
+              "sets": 4,
+              "reps": "8-12",
+              "notes": "RIR 2-3; glutes tight; full ROM"
+            },
+            {
+              "name": "Dumbbell Rear Delt Fly",
+              "sets": 4,
+              "reps": "10-12",
+              "notes": "RIR 1-2; slight bend elbows; control"
+            },
+            {
+              "name": "Dumbbell Incline Curl",
+              "sets": 3,
+              "reps": "10-12",
+              "notes": "RIR 1-2; long head stretch"
+            },
+            {
+              "name": "Dumbbell Lateral Raise (partials last reps)",
+              "sets": 3,
+              "reps": "10-12",
+              "notes": "RIR 1-2; finish with 3-5 partials if able"
+            },
+            {
+              "name": "Close-Grip Dumbbell Press (floor or bench)",
+              "sets": 3,
+              "reps": "8-12",
+              "notes": "RIR 2; triceps focus"
+            }
+          ],
+          "estimated_duration_mins": 70
+        },
+        {
+          "day_number": 5,
+          "type": "training",
+          "name": "Lower B (Posterior Chain/Glutes)",
+          "focus": "Glutes, hamstrings, posterior chain",
+          "exercises": [
+            {
+              "name": "Dumbbell Romanian Deadlift",
+              "sets": 5,
+              "reps": "8-12",
+              "notes": "RIR 2; 3s eccentric on first 6 reps"
+            },
+            {
+              "name": "Dumbbell Hip Thrust (bench) or Glute Bridge (floor)",
+              "sets": 4,
+              "reps": "8-12",
+              "notes": "RIR 1-2; 1-2s squeeze at lockout"
+            },
+            {
+              "name": "Reverse Lunge (DBs at sides)",
+              "sets": 3,
+              "reps": "10-12/side",
+              "notes": "RIR 2; controlled knee tracking"
+            },
+            {
+              "name": "Single-Leg RDL",
+              "sets": 3,
+              "reps": "10-12/side",
+              "notes": "RIR 2-3; balance and hip hinge"
+            },
+            {
+              "name": "Side Plank",
+              "sets": 3,
+              "reps": "30-45s/side",
+              "notes": "Stop 1-2 reps-in-reserve of form breakdown"
+            }
+          ],
+          "estimated_duration_mins": 70
+        },
+        {
+          "day_number": 6,
+          "type": "training",
+          "name": "Upper C (Arms/Chest Pump)",
+          "focus": "Arms, chest, delts (aesthetic volume)",
+          "exercises": [
+            {
+              "name": "Dumbbell Floor Press",
+              "sets": 4,
+              "reps": "8-12",
+              "notes": "RIR 1-2; drive triceps; controlled"
+            },
+            {
+              "name": "Dumbbell Fly (floor or bench)",
+              "sets": 3,
+              "reps": "10-12",
+              "notes": "RIR 2; deep stretch without shoulder pain"
+            },
+            {
+              "name": "Alternating Dumbbell Curl",
+              "sets": 4,
+              "reps": "8-12/side",
+              "notes": "RIR 1-2; supinate hard at top"
+            },
+            {
+              "name": "Hammer Curl",
+              "sets": 3,
+              "reps": "10-12",
+              "notes": "RIR 1-2; brachialis focus"
+            },
+            {
+              "name": "Overhead Dumbbell Triceps Extension",
+              "sets": 4,
+              "reps": "10-12",
+              "notes": "RIR 1-2; long head stretch"
+            },
+            {
+              "name": "Dumbbell Lateral Raise (slow eccentric)",
+              "sets": 3,
+              "reps": "10-12",
+              "notes": "RIR 1-2; 3s eccentric"
+            }
+          ],
+          "estimated_duration_mins": 65
+        },
+        {
+          "day_number": 7,
+          "type": "training",
+          "name": "Lower C (Quads/Glutes + Calves)",
+          "focus": "Leg hypertrophy (quad/glute) + calves",
+          "exercises": [
+            {
+              "name": "Front-Foot Elevated Split Squat",
+              "sets": 4,
+              "reps": "8-12/side",
+              "notes": "RIR 1-2; knee forward; deep ROM"
+            },
+            {
+              "name": "Dumbbell Sumo Squat",
+              "sets": 4,
+              "reps": "8-12",
+              "notes": "RIR 2; 1s pause at bottom"
+            },
+            {
+              "name": "Dumbbell Step-Up",
+              "sets": 3,
+              "reps": "10-12/side",
+              "notes": "RIR 2; control descent"
+            },
+            {
+              "name": "Dumbbell Calf Raise (single-leg if needed)",
+              "sets": 5,
+              "reps": "10-12",
+              "notes": "RIR 1-2; full stretch"
+            },
+            {
+              "name": "Hanging Knee Raise (if bar) or Reverse Crunch",
+              "sets": 3,
+              "reps": "10-12",
+              "notes": "RIR 2; posterior pelvic tilt"
+            }
+          ],
+          "estimated_duration_mins": 70
+        }
+      ]
+    },
+    {
+      "week_number": 2,
+      "mesocycle_index": 0,
+      "theme": "Accumulation - Add volume or reps (controlled fatigue)",
+      "days": [
+        {
+          "day_number": 1,
+          "type": "training",
+          "name": "Upper A (Chest/Back Emphasis)",
+          "focus": "Chest and back hypertrophy",
+          "exercises": [
+            {
+              "name": "Dumbbell Bench Press",
+              "sets": 5,
+              "reps": "8-12",
+              "notes": "Add 1 set vs W1; RIR 2; keep rep quality"
+            },
+            {
+              "name": "One-Arm Dumbbell Row",
+              "sets": 4,
+              "reps": "8-12/side",
+              "notes": "RIR 1-2; add reps before load"
+            },
+            {
+              "name": "Incline Dumbbell Press",
+              "sets": 3,
+              "reps": "8-12",
+              "notes": "RIR 2; slight pause at bottom"
+            },
+            {
+              "name": "Dumbbell Pullover",
+              "sets": 3,
+              "reps": "10-12",
+              "notes": "RIR 2; keep lats engaged"
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 4,
+              "reps": "10-12",
+              "notes": "RIR 1-2; strict form"
+            },
+            {
+              "name": "Dumbbell Skull Crusher",
+              "sets": 4,
+              "reps": "10-12",
+              "notes": "Add 1 set vs W1; RIR 2"
+            }
+          ],
+          "estimated_duration_mins": 75
+        },
+        {
+          "day_number": 2,
+          "type": "training",
+          "name": "Lower A (Quads/Calves)",
+          "focus": "Quad-dominant legs + calves",
+          "exercises": [
+            {
+              "name": "Goblet Squat",
+              "sets": 5,
+              "reps": "8-12",
+              "notes": "RIR 1-2; add reps across sets"
+            },
+            {
+              "name": "Bulgarian Split Squat",
+              "sets": 4,
+              "reps": "8-12/side",
+              "notes": "RIR 1-2; aim +1 rep per set vs W1"
+            },
+            {
+              "name": "Dumbbell Romanian Deadlift",
+              "sets": 4,
+              "reps": "10-12",
+              "notes": "Add 1 set vs W1; RIR 2"
+            },
+            {
+              "name": "Dumbbell Standing Calf Raise",
+              "sets": 5,
+              "reps": "10-12",
+              "notes": "RIR 1-2; pause at peak"
+            },
+            {
+              "name": "Weighted Crunch (DB on chest)",
+              "sets": 3,
+              "reps": "10-12",
+              "notes": "RIR 2; slow reps"
+            }
+          ],
+          "estimated_duration_mins": 75
+        },
+        {
+          "day_number": 3,
+          "type": "rest",
+          "name": "Rest / Light Cardio Optional",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 4,
+          "type": "training",
+          "name": "Upper B (Back/Delts Emphasis)",
+          "focus": "Back, rear delts, shoulders",
+          "exercises": [
+            {
+              "name": "Chest-Supported Dumbbell Row or Bent-Over DB Row",
+              "sets": 5,
+              "reps": "8-12",
+              "notes": "Add 1 set vs W1; RIR 2"
+            },
+            {
+              "name": "Dumbbell Overhead Press",
+              "sets": 4,
+              "reps": "8-12",
+              "notes": "RIR 2; add reps before load"
+            },
+            {
+              "name": "Dumbbell Rear Delt Fly",
+              "sets": 4,
+              "reps": "10-12",
+              "notes": "RIR 1-2; strict"
+            },
+            {
+              "name": "Dumbbell Incline Curl",
+              "sets": 4,
+              "reps": "10-12",
+              "notes": "Add 1 set vs W1; RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 3,
+              "reps": "10-12",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Close-Grip Dumbbell Press",
+              "sets": 3,
+              "reps": "8-12",
+              "notes": "RIR 2"
+            }
+          ],
+          "estimated_duration_mins": 75
+        },
+        {
+          "day_number": 5,
+          "type": "training",
+          "name": "Lower B (Posterior Chain/Glutes)",
+          "focus": "Glutes, hamstrings, posterior chain",
+          "exercises": [
+            {
+              "name": "Dumbbell Romanian Deadlift",
+              "sets": 5,
+              "reps": "8-12",
+              "notes": "RIR 1-2; keep hinge consistent"
+            },
+            {
+              "name": "Dumbbell Hip Thrust or Glute Bridge",
+              "sets": 5,
+              "reps": "8-12",
+              "notes": "Add 1 set vs W1; RIR 1-2"
+            },
+            {
+              "name": "Reverse Lunge",
+              "sets": 3,
+              "reps": "10-12/side",
+              "notes": "RIR 2"
+            },
+            {
+              "name": "Single-Leg RDL",
+              "sets": 3,
+              "reps": "10-12/side",
+              "notes": "RIR 2"
+            },
+            {
+              "name": "Side Plank",
+              "sets": 3,
+              "reps": "35-50s/side",
+              "notes": "Slightly longer holds than W1"
+            }
+          ],
+          "estimated_duration_mins": 75
+        },
+        {
+          "day_number": 6,
+          "type": "training",
+          "name": "Upper C (Arms/Chest Pump)",
+          "focus": "Arms, chest, delts (aesthetic volume)",
+          "exercises": [
+            {
+              "name": "Dumbbell Floor Press",
+              "sets": 4,
+              "reps": "8-12",
+              "notes": "RIR 1-2; add reps"
+            },
+            {
+              "name": "Dumbbell Fly",
+              "sets": 4,
+              "reps": "10-12",
+              "notes": "Add 1 set vs W1; RIR 2"
+            },
+            {
+              "name": "Alternating Dumbbell Curl",
+              "sets": 4,
+              "reps": "8-12/side",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Hammer Curl",
+              "sets": 3,
+              "reps": "10-12",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Overhead Dumbbell Triceps Extension",
+              "sets": 4,
+              "reps": "10-12",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 4,
+              "reps": "10-12",
+              "notes": "Add 1 set vs W1; RIR 1-2"
+            }
+          ],
+          "estimated_duration_mins": 70
+        },
+        {
+          "day_number": 7,
+          "type": "training",
+          "name": "Lower C (Quads/Glutes + Calves)",
+          "focus": "Leg hypertrophy (quad/glute) + calves",
+          "exercises": [
+            {
+              "name": "Front-Foot Elevated Split Squat",
+              "sets": 4,
+              "reps": "8-12/side",
+              "notes": "RIR 1-2; add reps"
+            },
+            {
+              "name": "Dumbbell Sumo Squat",
+              "sets": 5,
+              "reps": "8-12",
+              "notes": "Add 1 set vs W1; RIR 2"
+            },
+            {
+              "name": "Dumbbell Step-Up",
+              "sets": 3,
+              "reps": "10-12/side",
+              "notes": "RIR 2"
+            },
+            {
+              "name": "Dumbbell Calf Raise (single-leg if needed)",
+              "sets": 5,
+              "reps": "10-12",
+              "notes": "RIR 1-2; slow eccentric"
+            },
+            {
+              "name": "Reverse Crunch",
+              "sets": 3,
+              "reps": "10-12",
+              "notes": "RIR 2"
+            }
+          ],
+          "estimated_duration_mins": 75
+        }
+      ]
+    },
+    {
+      "week_number": 3,
+      "mesocycle_index": 0,
+      "theme": "Accumulation - Peak volume week (near-failure on accessories)",
+      "days": [
+        {
+          "day_number": 1,
+          "type": "training",
+          "name": "Upper A (Chest/Back Emphasis)",
+          "focus": "Chest and back hypertrophy",
+          "exercises": [
+            {
+              "name": "Dumbbell Bench Press",
+              "sets": 5,
+              "reps": "8-12",
+              "notes": "RIR 1-2; last set optional rest-pause (1 short break) if form holds"
+            },
+            {
+              "name": "One-Arm Dumbbell Row",
+              "sets": 5,
+              "reps": "8-12/side",
+              "notes": "Add 1 set vs W2; RIR 1-2"
+            },
+            {
+              "name": "Incline Dumbbell Press",
+              "sets": 4,
+              "reps": "8-12",
+              "notes": "Add 1 set vs W2; RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Pullover",
+              "sets": 3,
+              "reps": "10-12",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 5,
+              "reps": "10-12",
+              "notes": "Add 1 set vs W2; last set to RIR 0-1"
+            },
+            {
+              "name": "Dumbbell Skull Crusher",
+              "sets": 4,
+              "reps": "10-12",
+              "notes": "RIR 1-2"
+            }
+          ],
+          "estimated_duration_mins": 80
+        },
+        {
+          "day_number": 2,
+          "type": "training",
+          "name": "Lower A (Quads/Calves)",
+          "focus": "Quad-dominant legs + calves",
+          "exercises": [
+            {
+              "name": "Goblet Squat",
+              "sets": 6,
+              "reps": "8-12",
+              "notes": "Add 1 set; RIR 1-2; pause reps if needed"
+            },
+            {
+              "name": "Bulgarian Split Squat",
+              "sets": 4,
+              "reps": "8-12/side",
+              "notes": "RIR 1; last set can approach RIR 0-1"
+            },
+            {
+              "name": "Dumbbell Romanian Deadlift",
+              "sets": 4,
+              "reps": "10-12",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Standing Calf Raise",
+              "sets": 6,
+              "reps": "10-12",
+              "notes": "Add 1 set; RIR 1-2; full ROM"
+            },
+            {
+              "name": "Weighted Crunch (DB on chest)",
+              "sets": 4,
+              "reps": "10-12",
+              "notes": "Add 1 set; RIR 1-2"
+            }
+          ],
+          "estimated_duration_mins": 80
+        },
+        {
+          "day_number": 3,
+          "type": "rest",
+          "name": "Rest",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 4,
+          "type": "training",
+          "name": "Upper B (Back/Delts Emphasis)",
+          "focus": "Back, rear delts, shoulders",
+          "exercises": [
+            {
+              "name": "Chest-Supported Dumbbell Row or Bent-Over DB Row",
+              "sets": 5,
+              "reps": "8-12",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Overhead Press",
+              "sets": 5,
+              "reps": "8-12",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Rear Delt Fly",
+              "sets": 5,
+              "reps": "10-12",
+              "notes": "Add 1 set; last set RIR 0-1"
+            },
+            {
+              "name": "Dumbbell Incline Curl",
+              "sets": 4,
+              "reps": "10-12",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 4,
+              "reps": "10-12",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Close-Grip Dumbbell Press",
+              "sets": 4,
+              "reps": "8-12",
+              "notes": "Add 1 set; RIR 1-2"
+            }
+          ],
+          "estimated_duration_mins": 80
+        },
+        {
+          "day_number": 5,
+          "type": "training",
+          "name": "Lower B (Posterior Chain/Glutes)",
+          "focus": "Glutes, hamstrings, posterior chain",
+          "exercises": [
+            {
+              "name": "Dumbbell Romanian Deadlift",
+              "sets": 6,
+              "reps": "8-12",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Hip Thrust or Glute Bridge",
+              "sets": 5,
+              "reps": "8-12",
+              "notes": "RIR 1; strong lockout"
+            },
+            {
+              "name": "Reverse Lunge",
+              "sets": 4,
+              "reps": "10-12/side",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Single-Leg RDL",
+              "sets": 3,
+              "reps": "10-12/side",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Side Plank",
+              "sets": 3,
+              "reps": "40-60s/side",
+              "notes": "Progress hold time; crisp alignment"
+            }
+          ],
+          "estimated_duration_mins": 80
+        },
+        {
+          "day_number": 6,
+          "type": "training",
+          "name": "Upper C (Arms/Chest Pump)",
+          "focus": "Arms, chest, delts (aesthetic volume)",
+          "exercises": [
+            {
+              "name": "Dumbbell Floor Press",
+              "sets": 5,
+              "reps": "8-12",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Fly",
+              "sets": 4,
+              "reps": "10-12",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Alternating Dumbbell Curl",
+              "sets": 5,
+              "reps": "8-12/side",
+              "notes": "Add 1 set; last set RIR 0-1"
+            },
+            {
+              "name": "Hammer Curl",
+              "sets": 4,
+              "reps": "10-12",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Overhead Dumbbell Triceps Extension",
+              "sets": 5,
+              "reps": "10-12",
+              "notes": "Add 1 set; last set RIR 0-1"
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 4,
+              "reps": "10-12",
+              "notes": "RIR 0-1 on final set"
+            }
+          ],
+          "estimated_duration_mins": 80
+        },
+        {
+          "day_number": 7,
+          "type": "training",
+          "name": "Lower C (Quads/Glutes + Calves)",
+          "focus": "Leg hypertrophy (quad/glute) + calves",
+          "exercises": [
+            {
+              "name": "Front-Foot Elevated Split Squat",
+              "sets": 5,
+              "reps": "8-12/side",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Sumo Squat",
+              "sets": 5,
+              "reps": "8-12",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Step-Up",
+              "sets": 4,
+              "reps": "10-12/side",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Calf Raise (single-leg if needed)",
+              "sets": 6,
+              "reps": "10-12",
+              "notes": "Add 1 set; last set RIR 0-1"
+            },
+            {
+              "name": "Reverse Crunch",
+              "sets": 4,
+              "reps": "10-12",
+              "notes": "Add 1 set; controlled"
+            }
+          ],
+          "estimated_duration_mins": 80
+        }
+      ]
+    },
+    {
+      "week_number": 4,
+      "mesocycle_index": 1,
+      "theme": "Deload - Reduce volume, keep movement patterns",
+      "days": [
+        {
+          "day_number": 1,
+          "type": "training",
+          "name": "Upper A (Deload)",
+          "focus": "Technique + light pump",
+          "exercises": [
+            {
+              "name": "Dumbbell Bench Press",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 4-5; smooth tempo"
+            },
+            {
+              "name": "One-Arm Dumbbell Row",
+              "sets": 2,
+              "reps": "8-12/side",
+              "notes": "RIR 4-5; pause lightly at top"
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 2,
+              "reps": "10-12",
+              "notes": "RIR 4; no intensity techniques"
+            },
+            {
+              "name": "Dumbbell Curl",
+              "sets": 2,
+              "reps": "10-12",
+              "notes": "RIR 4"
+            }
+          ],
+          "estimated_duration_mins": 40
+        },
+        {
+          "day_number": 2,
+          "type": "training",
+          "name": "Lower A (Deload)",
+          "focus": "Technique + light pump",
+          "exercises": [
+            {
+              "name": "Goblet Squat",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 4-5; controlled depth"
+            },
+            {
+              "name": "Dumbbell Romanian Deadlift",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 4-5; easy hinge"
+            },
+            {
+              "name": "Dumbbell Calf Raise",
+              "sets": 2,
+              "reps": "10-12",
+              "notes": "RIR 4"
+            },
+            {
+              "name": "Crunch",
+              "sets": 2,
+              "reps": "10-12",
+              "notes": "RIR 4"
+            }
+          ],
+          "estimated_duration_mins": 40
+        },
+        {
+          "day_number": 3,
+          "type": "rest",
+          "name": "Rest",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 4,
+          "type": "training",
+          "name": "Upper B (Deload)",
+          "focus": "Technique + light pump",
+          "exercises": [
+            {
+              "name": "Dumbbell Overhead Press",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 4-5"
+            },
+            {
+              "name": "Chest-Supported DB Row or Bent-Over DB Row",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 4-5"
+            },
+            {
+              "name": "Dumbbell Rear Delt Fly",
+              "sets": 2,
+              "reps": "10-12",
+              "notes": "RIR 4"
+            },
+            {
+              "name": "Close-Grip Dumbbell Press",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 4"
+            }
+          ],
+          "estimated_duration_mins": 40
+        },
+        {
+          "day_number": 5,
+          "type": "training",
+          "name": "Lower B (Deload)",
+          "focus": "Technique + light pump",
+          "exercises": [
+            {
+              "name": "Dumbbell Hip Thrust or Glute Bridge",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 4-5"
+            },
+            {
+              "name": "Reverse Lunge",
+              "sets": 2,
+              "reps": "8-12/side",
+              "notes": "RIR 4"
+            },
+            {
+              "name": "Side Plank",
+              "sets": 2,
+              "reps": "25-40s/side",
+              "notes": "Easy holds"
+            }
+          ],
+          "estimated_duration_mins": 35
+        },
+        {
+          "day_number": 6,
+          "type": "training",
+          "name": "Upper C (Deload)",
+          "focus": "Arms + delts light pump",
+          "exercises": [
+            {
+              "name": "Dumbbell Floor Press",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 4-5"
+            },
+            {
+              "name": "Alternating Dumbbell Curl",
+              "sets": 2,
+              "reps": "10-12/side",
+              "notes": "RIR 4"
+            },
+            {
+              "name": "Overhead Dumbbell Triceps Extension",
+              "sets": 2,
+              "reps": "10-12",
+              "notes": "RIR 4"
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 2,
+              "reps": "10-12",
+              "notes": "RIR 4"
+            }
+          ],
+          "estimated_duration_mins": 40
+        },
+        {
+          "day_number": 7,
+          "type": "training",
+          "name": "Lower C (Deload)",
+          "focus": "Legs light pump + calves",
+          "exercises": [
+            {
+              "name": "Bulgarian Split Squat",
+              "sets": 2,
+              "reps": "8-12/side",
+              "notes": "RIR 4"
+            },
+            {
+              "name": "Dumbbell Sumo Squat",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 4"
+            },
+            {
+              "name": "Dumbbell Calf Raise",
+              "sets": 2,
+              "reps": "10-12",
+              "notes": "RIR 4"
+            }
+          ],
+          "estimated_duration_mins": 35
+        }
+      ]
+    },
+    {
+      "week_number": 5,
+      "mesocycle_index": 2,
+      "theme": "Intensification - Heavier sets, moderate volume",
+      "days": [
+        {
+          "day_number": 1,
+          "type": "training",
+          "name": "Upper A (Heavy Press/Row)",
+          "focus": "Chest + back strength-biased hypertrophy",
+          "exercises": [
+            {
+              "name": "Dumbbell Bench Press",
+              "sets": 5,
+              "reps": "5-8",
+              "notes": "RIR 2; longer rest; add load if possible"
+            },
+            {
+              "name": "One-Arm Dumbbell Row",
+              "sets": 5,
+              "reps": "5-8/side",
+              "notes": "RIR 2; use straps if grip limits"
+            },
+            {
+              "name": "Incline Dumbbell Press",
+              "sets": 3,
+              "reps": "6-8",
+              "notes": "RIR 2"
+            },
+            {
+              "name": "Chest-Supported DB Row or Bent-Over DB Row",
+              "sets": 3,
+              "reps": "6-8",
+              "notes": "RIR 2; strict"
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 3,
+              "reps": "8-10",
+              "notes": "RIR 1-2"
+            }
+          ],
+          "estimated_duration_mins": 75
+        },
+        {
+          "day_number": 2,
+          "type": "training",
+          "name": "Lower A (Heavy Squat Pattern)",
+          "focus": "Quad-dominant strength-biased hypertrophy",
+          "exercises": [
+            {
+              "name": "Goblet Squat",
+              "sets": 6,
+              "reps": "5-8",
+              "notes": "RIR 2; if load limited, add 2s pause at bottom"
+            },
+            {
+              "name": "Bulgarian Split Squat",
+              "sets": 4,
+              "reps": "6-8/side",
+              "notes": "RIR 1-2; heavy DBs"
+            },
+            {
+              "name": "Dumbbell Romanian Deadlift",
+              "sets": 4,
+              "reps": "6-8",
+              "notes": "RIR 2; strong brace"
+            },
+            {
+              "name": "Dumbbell Calf Raise",
+              "sets": 4,
+              "reps": "8-10",
+              "notes": "RIR 1-2; hard squeeze"
+            }
+          ],
+          "estimated_duration_mins": 75
+        },
+        {
+          "day_number": 3,
+          "type": "rest",
+          "name": "Rest",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 4,
+          "type": "training",
+          "name": "Upper B (Heavy OHP + Back)",
+          "focus": "Shoulders + back strength-biased hypertrophy",
+          "exercises": [
+            {
+              "name": "Dumbbell Overhead Press",
+              "sets": 5,
+              "reps": "5-8",
+              "notes": "RIR 2; full ROM"
+            },
+            {
+              "name": "Chest-Supported DB Row or Bent-Over DB Row",
+              "sets": 5,
+              "reps": "5-8",
+              "notes": "RIR 2; controlled"
+            },
+            {
+              "name": "Dumbbell Rear Delt Fly",
+              "sets": 3,
+              "reps": "8-10",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Incline Curl",
+              "sets": 3,
+              "reps": "6-8",
+              "notes": "RIR 1-2; strict"
+            },
+            {
+              "name": "Close-Grip Dumbbell Press",
+              "sets": 3,
+              "reps": "6-8",
+              "notes": "RIR 2"
+            }
+          ],
+          "estimated_duration_mins": 75
+        },
+        {
+          "day_number": 5,
+          "type": "training",
+          "name": "Lower B (Heavy Hinge/Glutes)",
+          "focus": "Posterior chain strength-biased hypertrophy",
+          "exercises": [
+            {
+              "name": "Dumbbell Romanian Deadlift",
+              "sets": 6,
+              "reps": "5-8",
+              "notes": "RIR 2; long rests"
+            },
+            {
+              "name": "Dumbbell Hip Thrust or Glute Bridge",
+              "sets": 4,
+              "reps": "6-8",
+              "notes": "RIR 1-2; 1s pause at top"
+            },
+            {
+              "name": "Reverse Lunge",
+              "sets": 3,
+              "reps": "6-8/side",
+              "notes": "RIR 2"
+            },
+            {
+              "name": "Side Plank",
+              "sets": 3,
+              "reps": "35-55s/side",
+              "notes": "Hard brace; clean alignment"
+            }
+          ],
+          "estimated_duration_mins": 75
+        },
+        {
+          "day_number": 6,
+          "type": "training",
+          "name": "Upper C (Arms Heavy + Delts)",
+          "focus": "Arms strength-biased hypertrophy",
+          "exercises": [
+            {
+              "name": "Dumbbell Curl (standing)",
+              "sets": 5,
+              "reps": "5-8",
+              "notes": "RIR 1-2; avoid swinging"
+            },
+            {
+              "name": "Hammer Curl",
+              "sets": 3,
+              "reps": "6-8",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Close-Grip Dumbbell Press (floor or bench)",
+              "sets": 5,
+              "reps": "5-8",
+              "notes": "RIR 2"
+            },
+            {
+              "name": "Overhead Dumbbell Triceps Extension",
+              "sets": 3,
+              "reps": "6-8",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 3,
+              "reps": "8-10",
+              "notes": "RIR 1-2"
+            }
+          ],
+          "estimated_duration_mins": 70
+        },
+        {
+          "day_number": 7,
+          "type": "training",
+          "name": "Lower C (Single-Leg Heavy + Calves)",
+          "focus": "Legs strength-biased hypertrophy",
+          "exercises": [
+            {
+              "name": "Front-Foot Elevated Split Squat",
+              "sets": 5,
+              "reps": "5-8/side",
+              "notes": "RIR 1-2; heavy DBs"
+            },
+            {
+              "name": "Dumbbell Sumo Squat",
+              "sets": 4,
+              "reps": "5-8",
+              "notes": "RIR 2; controlled"
+            },
+            {
+              "name": "Dumbbell Step-Up",
+              "sets": 3,
+              "reps": "6-8/side",
+              "notes": "RIR 2"
+            },
+            {
+              "name": "Dumbbell Calf Raise",
+              "sets": 4,
+              "reps": "8-10",
+              "notes": "RIR 1-2"
+            }
+          ],
+          "estimated_duration_mins": 75
+        }
+      ]
+    },
+    {
+      "week_number": 6,
+      "mesocycle_index": 2,
+      "theme": "Intensification - Progress load/reps (keep reps crisp)",
+      "days": [
+        {
+          "day_number": 1,
+          "type": "training",
+          "name": "Upper A (Heavy Press/Row)",
+          "focus": "Chest + back strength-biased hypertrophy",
+          "exercises": [
+            {
+              "name": "Dumbbell Bench Press",
+              "sets": 5,
+              "reps": "5-8",
+              "notes": "Aim +1 rep per set vs W5 or small load increase; RIR 1-2"
+            },
+            {
+              "name": "One-Arm Dumbbell Row",
+              "sets": 5,
+              "reps": "5-8/side",
+              "notes": "RIR 1-2; pause at top"
+            },
+            {
+              "name": "Incline Dumbbell Press",
+              "sets": 4,
+              "reps": "6-8",
+              "notes": "Add 1 set vs W5; RIR 2"
+            },
+            {
+              "name": "Chest-Supported DB Row or Bent-Over DB Row",
+              "sets": 3,
+              "reps": "6-8",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 3,
+              "reps": "8-10",
+              "notes": "RIR 1-2"
+            }
+          ],
+          "estimated_duration_mins": 80
+        },
+        {
+          "day_number": 2,
+          "type": "training",
+          "name": "Lower A (Heavy Squat Pattern)",
+          "focus": "Quad-dominant strength-biased hypertrophy",
+          "exercises": [
+            {
+              "name": "Goblet Squat",
+              "sets": 6,
+              "reps": "5-8",
+              "notes": "RIR 1-2; add reps or pause"
+            },
+            {
+              "name": "Bulgarian Split Squat",
+              "sets": 5,
+              "reps": "6-8/side",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Romanian Deadlift",
+              "sets": 4,
+              "reps": "6-8",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Calf Raise",
+              "sets": 4,
+              "reps": "8-10",
+              "notes": "RIR 1-2"
+            }
+          ],
+          "estimated_duration_mins": 80
+        },
+        {
+          "day_number": 3,
+          "type": "rest",
+          "name": "Rest",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 4,
+          "type": "training",
+          "name": "Upper B (Heavy OHP + Back)",
+          "focus": "Shoulders + back strength-biased hypertrophy",
+          "exercises": [
+            {
+              "name": "Dumbbell Overhead Press",
+              "sets": 5,
+              "reps": "5-8",
+              "notes": "RIR 1-2; add reps before load"
+            },
+            {
+              "name": "Chest-Supported DB Row or Bent-Over DB Row",
+              "sets": 5,
+              "reps": "5-8",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Rear Delt Fly",
+              "sets": 4,
+              "reps": "8-10",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Incline Curl",
+              "sets": 3,
+              "reps": "6-8",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Close-Grip Dumbbell Press",
+              "sets": 4,
+              "reps": "6-8",
+              "notes": "Add 1 set; RIR 1-2"
+            }
+          ],
+          "estimated_duration_mins": 80
+        },
+        {
+          "day_number": 5,
+          "type": "training",
+          "name": "Lower B (Heavy Hinge/Glutes)",
+          "focus": "Posterior chain strength-biased hypertrophy",
+          "exercises": [
+            {
+              "name": "Dumbbell Romanian Deadlift",
+              "sets": 6,
+              "reps": "5-8",
+              "notes": "RIR 1-2; consistent hinge"
+            },
+            {
+              "name": "Dumbbell Hip Thrust or Glute Bridge",
+              "sets": 5,
+              "reps": "6-8",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Reverse Lunge",
+              "sets": 3,
+              "reps": "6-8/side",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Side Plank",
+              "sets": 3,
+              "reps": "40-60s/side",
+              "notes": "Progress hold time"
+            }
+          ],
+          "estimated_duration_mins": 80
+        },
+        {
+          "day_number": 6,
+          "type": "training",
+          "name": "Upper C (Arms Heavy + Delts)",
+          "focus": "Arms strength-biased hypertrophy",
+          "exercises": [
+            {
+              "name": "Dumbbell Curl (standing)",
+              "sets": 5,
+              "reps": "5-8",
+              "notes": "RIR 1-2; add reps"
+            },
+            {
+              "name": "Hammer Curl",
+              "sets": 4,
+              "reps": "6-8",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Close-Grip Dumbbell Press (floor or bench)",
+              "sets": 5,
+              "reps": "5-8",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Overhead Dumbbell Triceps Extension",
+              "sets": 4,
+              "reps": "6-8",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 3,
+              "reps": "8-10",
+              "notes": "RIR 1-2"
+            }
+          ],
+          "estimated_duration_mins": 75
+        },
+        {
+          "day_number": 7,
+          "type": "training",
+          "name": "Lower C (Single-Leg Heavy + Calves)",
+          "focus": "Legs strength-biased hypertrophy",
+          "exercises": [
+            {
+              "name": "Front-Foot Elevated Split Squat",
+              "sets": 5,
+              "reps": "5-8/side",
+              "notes": "RIR 1-2; add reps"
+            },
+            {
+              "name": "Dumbbell Sumo Squat",
+              "sets": 5,
+              "reps": "5-8",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Step-Up",
+              "sets": 3,
+              "reps": "6-8/side",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Calf Raise",
+              "sets": 4,
+              "reps": "8-10",
+              "notes": "RIR 1-2"
+            }
+          ],
+          "estimated_duration_mins": 80
+        }
+      ]
+    },
+    {
+      "week_number": 7,
+      "mesocycle_index": 2,
+      "theme": "Intensification - Peak heavy week (limit grind reps)",
+      "days": [
+        {
+          "day_number": 1,
+          "type": "training",
+          "name": "Upper A (Heavy Press/Row)",
+          "focus": "Chest + back strength-biased hypertrophy",
+          "exercises": [
+            {
+              "name": "Dumbbell Bench Press",
+              "sets": 6,
+              "reps": "5-8",
+              "notes": "Add 1 set; RIR 1; stop before form breaks"
+            },
+            {
+              "name": "One-Arm Dumbbell Row",
+              "sets": 6,
+              "reps": "5-8/side",
+              "notes": "Add 1 set; RIR 1"
+            },
+            {
+              "name": "Incline Dumbbell Press",
+              "sets": 4,
+              "reps": "6-8",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Chest-Supported DB Row or Bent-Over DB Row",
+              "sets": 4,
+              "reps": "6-8",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 3,
+              "reps": "8-10",
+              "notes": "RIR 1"
+            }
+          ],
+          "estimated_duration_mins": 85
+        },
+        {
+          "day_number": 2,
+          "type": "training",
+          "name": "Lower A (Heavy Squat Pattern)",
+          "focus": "Quad-dominant strength-biased hypertrophy",
+          "exercises": [
+            {
+              "name": "Goblet Squat",
+              "sets": 7,
+              "reps": "5-8",
+              "notes": "Add 1 set; RIR 1-2; use pauses if needed"
+            },
+            {
+              "name": "Bulgarian Split Squat",
+              "sets": 5,
+              "reps": "6-8/side",
+              "notes": "RIR 1"
+            },
+            {
+              "name": "Dumbbell Romanian Deadlift",
+              "sets": 5,
+              "reps": "6-8",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Calf Raise",
+              "sets": 5,
+              "reps": "8-10",
+              "notes": "Add 1 set; RIR 1"
+            }
+          ],
+          "estimated_duration_mins": 85
+        },
+        {
+          "day_number": 3,
+          "type": "rest",
+          "name": "Rest",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 4,
+          "type": "training",
+          "name": "Upper B (Heavy OHP + Back)",
+          "focus": "Shoulders + back strength-biased hypertrophy",
+          "exercises": [
+            {
+              "name": "Dumbbell Overhead Press",
+              "sets": 6,
+              "reps": "5-8",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Chest-Supported DB Row or Bent-Over DB Row",
+              "sets": 6,
+              "reps": "5-8",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Rear Delt Fly",
+              "sets": 4,
+              "reps": "8-10",
+              "notes": "RIR 1"
+            },
+            {
+              "name": "Dumbbell Incline Curl",
+              "sets": 4,
+              "reps": "6-8",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Close-Grip Dumbbell Press",
+              "sets": 4,
+              "reps": "6-8",
+              "notes": "RIR 1-2"
+            }
+          ],
+          "estimated_duration_mins": 85
+        },
+        {
+          "day_number": 5,
+          "type": "training",
+          "name": "Lower B (Heavy Hinge/Glutes)",
+          "focus": "Posterior chain strength-biased hypertrophy",
+          "exercises": [
+            {
+              "name": "Dumbbell Romanian Deadlift",
+              "sets": 7,
+              "reps": "5-8",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Hip Thrust or Glute Bridge",
+              "sets": 5,
+              "reps": "6-8",
+              "notes": "RIR 1"
+            },
+            {
+              "name": "Reverse Lunge",
+              "sets": 4,
+              "reps": "6-8/side",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Side Plank",
+              "sets": 3,
+              "reps": "45-65s/side",
+              "notes": "Hard holds"
+            }
+          ],
+          "estimated_duration_mins": 85
+        },
+        {
+          "day_number": 6,
+          "type": "training",
+          "name": "Upper C (Arms Heavy + Delts)",
+          "focus": "Arms strength-biased hypertrophy",
+          "exercises": [
+            {
+              "name": "Dumbbell Curl (standing)",
+              "sets": 6,
+              "reps": "5-8",
+              "notes": "Add 1 set; RIR 1"
+            },
+            {
+              "name": "Hammer Curl",
+              "sets": 4,
+              "reps": "6-8",
+              "notes": "RIR 1"
+            },
+            {
+              "name": "Close-Grip Dumbbell Press (floor or bench)",
+              "sets": 6,
+              "reps": "5-8",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Overhead Dumbbell Triceps Extension",
+              "sets": 4,
+              "reps": "6-8",
+              "notes": "RIR 1"
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 3,
+              "reps": "8-10",
+              "notes": "RIR 1"
+            }
+          ],
+          "estimated_duration_mins": 80
+        },
+        {
+          "day_number": 7,
+          "type": "training",
+          "name": "Lower C (Single-Leg Heavy + Calves)",
+          "focus": "Legs strength-biased hypertrophy",
+          "exercises": [
+            {
+              "name": "Front-Foot Elevated Split Squat",
+              "sets": 6,
+              "reps": "5-8/side",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Sumo Squat",
+              "sets": 5,
+              "reps": "5-8",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Step-Up",
+              "sets": 4,
+              "reps": "6-8/side",
+              "notes": "Add 1 set; RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Calf Raise",
+              "sets": 5,
+              "reps": "8-10",
+              "notes": "RIR 1"
+            }
+          ],
+          "estimated_duration_mins": 85
+        }
+      ]
+    },
+    {
+      "week_number": 8,
+      "mesocycle_index": 3,
+      "theme": "Deload - Drop fatigue before realization",
+      "days": [
+        {
+          "day_number": 1,
+          "type": "training",
+          "name": "Upper A (Deload)",
+          "focus": "Light technique work",
+          "exercises": [
+            {
+              "name": "Dumbbell Bench Press",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 4-5; easy"
+            },
+            {
+              "name": "One-Arm Dumbbell Row",
+              "sets": 2,
+              "reps": "8-12/side",
+              "notes": "RIR 4-5"
+            },
+            {
+              "name": "Incline Dumbbell Press",
+              "sets": 1,
+              "reps": "8-12",
+              "notes": "RIR 4-5"
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 2,
+              "reps": "10-12",
+              "notes": "RIR 4"
+            }
+          ],
+          "estimated_duration_mins": 40
+        },
+        {
+          "day_number": 2,
+          "type": "training",
+          "name": "Lower A (Deload)",
+          "focus": "Light technique work",
+          "exercises": [
+            {
+              "name": "Goblet Squat",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 4-5"
+            },
+            {
+              "name": "Bulgarian Split Squat",
+              "sets": 1,
+              "reps": "8-12/side",
+              "notes": "RIR 4-5"
+            },
+            {
+              "name": "Dumbbell Romanian Deadlift",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 4-5"
+            },
+            {
+              "name": "Dumbbell Calf Raise",
+              "sets": 2,
+              "reps": "10-12",
+              "notes": "RIR 4"
+            }
+          ],
+          "estimated_duration_mins": 40
+        },
+        {
+          "day_number": 3,
+          "type": "rest",
+          "name": "Rest",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 4,
+          "type": "training",
+          "name": "Upper B (Deload)",
+          "focus": "Light technique work",
+          "exercises": [
+            {
+              "name": "Dumbbell Overhead Press",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 4-5"
+            },
+            {
+              "name": "Chest-Supported DB Row or Bent-Over DB Row",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 4-5"
+            },
+            {
+              "name": "Dumbbell Rear Delt Fly",
+              "sets": 2,
+              "reps": "10-12",
+              "notes": "RIR 4"
+            },
+            {
+              "name": "Dumbbell Curl",
+              "sets": 2,
+              "reps": "10-12",
+              "notes": "RIR 4"
+            }
+          ],
+          "estimated_duration_mins": 40
+        },
+        {
+          "day_number": 5,
+          "type": "training",
+          "name": "Lower B (Deload)",
+          "focus": "Light technique work",
+          "exercises": [
+            {
+              "name": "Dumbbell Hip Thrust or Glute Bridge",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 4-5"
+            },
+            {
+              "name": "Reverse Lunge",
+              "sets": 1,
+              "reps": "8-12/side",
+              "notes": "RIR 4-5"
+            },
+            {
+              "name": "Side Plank",
+              "sets": 2,
+              "reps": "25-40s/side",
+              "notes": "Easy"
+            }
+          ],
+          "estimated_duration_mins": 35
+        },
+        {
+          "day_number": 6,
+          "type": "training",
+          "name": "Upper C (Deload)",
+          "focus": "Arms light pump",
+          "exercises": [
+            {
+              "name": "Alternating Dumbbell Curl",
+              "sets": 2,
+              "reps": "10-12/side",
+              "notes": "RIR 4"
+            },
+            {
+              "name": "Close-Grip Dumbbell Press",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 4-5"
+            },
+            {
+              "name": "Overhead Dumbbell Triceps Extension",
+              "sets": 2,
+              "reps": "10-12",
+              "notes": "RIR 4"
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 2,
+              "reps": "10-12",
+              "notes": "RIR 4"
+            }
+          ],
+          "estimated_duration_mins": 40
+        },
+        {
+          "day_number": 7,
+          "type": "training",
+          "name": "Lower C (Deload)",
+          "focus": "Legs light pump",
+          "exercises": [
+            {
+              "name": "Dumbbell Sumo Squat",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 4-5"
+            },
+            {
+              "name": "Dumbbell Step-Up",
+              "sets": 1,
+              "reps": "8-12/side",
+              "notes": "RIR 4-5"
+            },
+            {
+              "name": "Dumbbell Calf Raise",
+              "sets": 2,
+              "reps": "10-12",
+              "notes": "RIR 4"
+            }
+          ],
+          "estimated_duration_mins": 35
+        }
+      ]
+    },
+    {
+      "week_number": 9,
+      "mesocycle_index": 4,
+      "theme": "Realization - Heavy low-volume (maximize tension)",
+      "days": [
+        {
+          "day_number": 1,
+          "type": "training",
+          "name": "Upper A (Realization Press/Row)",
+          "focus": "Chest + back heavy tension",
+          "exercises": [
+            {
+              "name": "Dumbbell Bench Press",
+              "sets": 5,
+              "reps": "3-5",
+              "notes": "RIR 1-2; 3-5 min rest; if DBs light, add 2s pause at bottom"
+            },
+            {
+              "name": "One-Arm Dumbbell Row",
+              "sets": 5,
+              "reps": "3-5/side",
+              "notes": "RIR 1-2; heavy and strict"
+            },
+            {
+              "name": "Incline Dumbbell Press",
+              "sets": 3,
+              "reps": "3-5",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Chest-Supported DB Row or Bent-Over DB Row",
+              "sets": 3,
+              "reps": "3-5",
+              "notes": "RIR 1-2"
+            }
+          ],
+          "estimated_duration_mins": 75
+        },
+        {
+          "day_number": 2,
+          "type": "training",
+          "name": "Lower A (Realization Squat Pattern)",
+          "focus": "Quads heavy tension",
+          "exercises": [
+            {
+              "name": "Goblet Squat",
+              "sets": 6,
+              "reps": "3-5",
+              "notes": "RIR 1-2; long rests; use pauses if load limited"
+            },
+            {
+              "name": "Bulgarian Split Squat",
+              "sets": 4,
+              "reps": "3-5/side",
+              "notes": "RIR 1-2; heavy"
+            },
+            {
+              "name": "Dumbbell Calf Raise",
+              "sets": 4,
+              "reps": "5-8",
+              "notes": "RIR 1-2; heavy and controlled"
+            }
+          ],
+          "estimated_duration_mins": 70
+        },
+        {
+          "day_number": 3,
+          "type": "rest",
+          "name": "Rest",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 4,
+          "type": "training",
+          "name": "Upper B (Realization OHP/Back)",
+          "focus": "Shoulders + back heavy tension",
+          "exercises": [
+            {
+              "name": "Dumbbell Overhead Press",
+              "sets": 5,
+              "reps": "3-5",
+              "notes": "RIR 1-2; long rests"
+            },
+            {
+              "name": "Chest-Supported DB Row or Bent-Over DB Row",
+              "sets": 5,
+              "reps": "3-5",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Rear Delt Fly",
+              "sets": 2,
+              "reps": "6-8",
+              "notes": "RIR 2; keep it easy (low volume phase)"
+            }
+          ],
+          "estimated_duration_mins": 70
+        },
+        {
+          "day_number": 5,
+          "type": "training",
+          "name": "Lower B (Realization Hinge/Glutes)",
+          "focus": "Posterior chain heavy tension",
+          "exercises": [
+            {
+              "name": "Dumbbell Romanian Deadlift",
+              "sets": 6,
+              "reps": "3-5",
+              "notes": "RIR 1-2; 3-5 min rest; straps ok"
+            },
+            {
+              "name": "Dumbbell Hip Thrust or Glute Bridge",
+              "sets": 4,
+              "reps": "3-5",
+              "notes": "RIR 1-2; pause at top"
+            },
+            {
+              "name": "Side Plank",
+              "sets": 3,
+              "reps": "40-60s/side",
+              "notes": "Hard brace"
+            }
+          ],
+          "estimated_duration_mins": 70
+        },
+        {
+          "day_number": 6,
+          "type": "training",
+          "name": "Upper C (Realization Arms)",
+          "focus": "Arms heavy tension",
+          "exercises": [
+            {
+              "name": "Dumbbell Curl (standing)",
+              "sets": 5,
+              "reps": "3-5",
+              "notes": "RIR 1-2; strict; long rest"
+            },
+            {
+              "name": "Close-Grip Dumbbell Press",
+              "sets": 5,
+              "reps": "3-5",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Overhead Dumbbell Triceps Extension",
+              "sets": 2,
+              "reps": "5-8",
+              "notes": "RIR 2; keep elbows healthy"
+            }
+          ],
+          "estimated_duration_mins": 60
+        },
+        {
+          "day_number": 7,
+          "type": "training",
+          "name": "Lower C (Realization Single-Leg + Calves)",
+          "focus": "Legs heavy tension",
+          "exercises": [
+            {
+              "name": "Front-Foot Elevated Split Squat",
+              "sets": 5,
+              "reps": "3-5/side",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Sumo Squat",
+              "sets": 4,
+              "reps": "3-5",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Calf Raise",
+              "sets": 4,
+              "reps": "5-8",
+              "notes": "RIR 1-2"
+            }
+          ],
+          "estimated_duration_mins": 70
+        }
+      ]
+    },
+    {
+      "week_number": 10,
+      "mesocycle_index": 4,
+      "theme": "Realization - Maintain heavy work, micro-progress",
+      "days": [
+        {
+          "day_number": 1,
+          "type": "training",
+          "name": "Upper A (Realization Press/Row)",
+          "focus": "Chest + back heavy tension",
+          "exercises": [
+            {
+              "name": "Dumbbell Bench Press",
+              "sets": 5,
+              "reps": "3-5",
+              "notes": "Add 1 rep on top sets or slight load increase; RIR 1-2"
+            },
+            {
+              "name": "One-Arm Dumbbell Row",
+              "sets": 5,
+              "reps": "3-5/side",
+              "notes": "RIR 1-2; strict"
+            },
+            {
+              "name": "Incline Dumbbell Press",
+              "sets": 3,
+              "reps": "3-5",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Chest-Supported DB Row or Bent-Over DB Row",
+              "sets": 3,
+              "reps": "3-5",
+              "notes": "RIR 1-2"
+            }
+          ],
+          "estimated_duration_mins": 75
+        },
+        {
+          "day_number": 2,
+          "type": "training",
+          "name": "Lower A (Realization Squat Pattern)",
+          "focus": "Quads heavy tension",
+          "exercises": [
+            {
+              "name": "Goblet Squat",
+              "sets": 6,
+              "reps": "3-5",
+              "notes": "RIR 1-2; pause if needed"
+            },
+            {
+              "name": "Bulgarian Split Squat",
+              "sets": 4,
+              "reps": "3-5/side",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Calf Raise",
+              "sets": 4,
+              "reps": "5-8",
+              "notes": "RIR 1-2"
+            }
+          ],
+          "estimated_duration_mins": 70
+        },
+        {
+          "day_number": 3,
+          "type": "rest",
+          "name": "Rest",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 4,
+          "type": "training",
+          "name": "Upper B (Realization OHP/Back)",
+          "focus": "Shoulders + back heavy tension",
+          "exercises": [
+            {
+              "name": "Dumbbell Overhead Press",
+              "sets": 5,
+              "reps": "3-5",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Chest-Supported DB Row or Bent-Over DB Row",
+              "sets": 5,
+              "reps": "3-5",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Rear Delt Fly",
+              "sets": 2,
+              "reps": "6-8",
+              "notes": "RIR 2; keep shoulder happy"
+            }
+          ],
+          "estimated_duration_mins": 70
+        },
+        {
+          "day_number": 5,
+          "type": "training",
+          "name": "Lower B (Realization Hinge/Glutes)",
+          "focus": "Posterior chain heavy tension",
+          "exercises": [
+            {
+              "name": "Dumbbell Romanian Deadlift",
+              "sets": 6,
+              "reps": "3-5",
+              "notes": "RIR 1-2; long rest"
+            },
+            {
+              "name": "Dumbbell Hip Thrust or Glute Bridge",
+              "sets": 4,
+              "reps": "3-5",
+              "notes": "RIR 1-2; pause at top"
+            },
+            {
+              "name": "Side Plank",
+              "sets": 3,
+              "reps": "45-65s/side",
+              "notes": "Progress hold time slightly"
+            }
+          ],
+          "estimated_duration_mins": 70
+        },
+        {
+          "day_number": 6,
+          "type": "training",
+          "name": "Upper C (Realization Arms)",
+          "focus": "Arms heavy tension",
+          "exercises": [
+            {
+              "name": "Dumbbell Curl (standing)",
+              "sets": 5,
+              "reps": "3-5",
+              "notes": "RIR 1-2; strict"
+            },
+            {
+              "name": "Close-Grip Dumbbell Press",
+              "sets": 5,
+              "reps": "3-5",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Hammer Curl",
+              "sets": 2,
+              "reps": "5-8",
+              "notes": "RIR 2; minimal volume"
+            }
+          ],
+          "estimated_duration_mins": 60
+        },
+        {
+          "day_number": 7,
+          "type": "training",
+          "name": "Lower C (Realization Single-Leg + Calves)",
+          "focus": "Legs heavy tension",
+          "exercises": [
+            {
+              "name": "Front-Foot Elevated Split Squat",
+              "sets": 5,
+              "reps": "3-5/side",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Sumo Squat",
+              "sets": 4,
+              "reps": "3-5",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Calf Raise",
+              "sets": 4,
+              "reps": "5-8",
+              "notes": "RIR 1-2"
+            }
+          ],
+          "estimated_duration_mins": 70
+        }
+      ]
+    },
+    {
+      "week_number": 11,
+      "mesocycle_index": 4,
+      "theme": "Realization - Peak performance then cap fatigue",
+      "days": [
+        {
+          "day_number": 1,
+          "type": "training",
+          "name": "Upper A (Realization Press/Row)",
+          "focus": "Chest + back heavy tension",
+          "exercises": [
+            {
+              "name": "Dumbbell Bench Press",
+              "sets": 4,
+              "reps": "3-5",
+              "notes": "Slight volume drop to manage fatigue; RIR 1 (no grinding)"
+            },
+            {
+              "name": "One-Arm Dumbbell Row",
+              "sets": 4,
+              "reps": "3-5/side",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Incline Dumbbell Press",
+              "sets": 2,
+              "reps": "3-5",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Chest-Supported DB Row or Bent-Over DB Row",
+              "sets": 2,
+              "reps": "3-5",
+              "notes": "RIR 1-2"
+            }
+          ],
+          "estimated_duration_mins": 65
+        },
+        {
+          "day_number": 2,
+          "type": "training",
+          "name": "Lower A (Realization Squat Pattern)",
+          "focus": "Quads heavy tension",
+          "exercises": [
+            {
+              "name": "Goblet Squat",
+              "sets": 5,
+              "reps": "3-5",
+              "notes": "RIR 1-2; stop if bracing degrades"
+            },
+            {
+              "name": "Bulgarian Split Squat",
+              "sets": 3,
+              "reps": "3-5/side",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Calf Raise",
+              "sets": 3,
+              "reps": "5-8",
+              "notes": "RIR 1-2"
+            }
+          ],
+          "estimated_duration_mins": 65
+        },
+        {
+          "day_number": 3,
+          "type": "rest",
+          "name": "Rest",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 4,
+          "type": "training",
+          "name": "Upper B (Realization OHP/Back)",
+          "focus": "Shoulders + back heavy tension",
+          "exercises": [
+            {
+              "name": "Dumbbell Overhead Press",
+              "sets": 4,
+              "reps": "3-5",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Chest-Supported DB Row or Bent-Over DB Row",
+              "sets": 4,
+              "reps": "3-5",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Rear Delt Fly",
+              "sets": 2,
+              "reps": "6-8",
+              "notes": "RIR 2; easy"
+            }
+          ],
+          "estimated_duration_mins": 60
+        },
+        {
+          "day_number": 5,
+          "type": "training",
+          "name": "Lower B (Realization Hinge/Glutes)",
+          "focus": "Posterior chain heavy tension",
+          "exercises": [
+            {
+              "name": "Dumbbell Romanian Deadlift",
+              "sets": 5,
+              "reps": "3-5",
+              "notes": "RIR 1-2; crisp reps"
+            },
+            {
+              "name": "Dumbbell Hip Thrust or Glute Bridge",
+              "sets": 3,
+              "reps": "3-5",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Side Plank",
+              "sets": 2,
+              "reps": "40-60s/side",
+              "notes": "Moderate effort"
+            }
+          ],
+          "estimated_duration_mins": 60
+        },
+        {
+          "day_number": 6,
+          "type": "training",
+          "name": "Upper C (Realization Arms)",
+          "focus": "Arms heavy tension",
+          "exercises": [
+            {
+              "name": "Dumbbell Curl (standing)",
+              "sets": 4,
+              "reps": "3-5",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Close-Grip Dumbbell Press",
+              "sets": 4,
+              "reps": "3-5",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Overhead Dumbbell Triceps Extension",
+              "sets": 2,
+              "reps": "5-8",
+              "notes": "RIR 2"
+            }
+          ],
+          "estimated_duration_mins": 55
+        },
+        {
+          "day_number": 7,
+          "type": "training",
+          "name": "Lower C (Realization Single-Leg + Calves)",
+          "focus": "Legs heavy tension",
+          "exercises": [
+            {
+              "name": "Front-Foot Elevated Split Squat",
+              "sets": 4,
+              "reps": "3-5/side",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Sumo Squat",
+              "sets": 3,
+              "reps": "3-5",
+              "notes": "RIR 1-2"
+            },
+            {
+              "name": "Dumbbell Calf Raise",
+              "sets": 3,
+              "reps": "5-8",
+              "notes": "RIR 1-2"
+            }
+          ],
+          "estimated_duration_mins": 60
+        }
+      ]
+    },
+    {
+      "week_number": 12,
+      "mesocycle_index": 5,
+      "theme": "Deload / Resensitization - Recover and prepare for next macrocycle",
+      "days": [
+        {
+          "day_number": 1,
+          "type": "training",
+          "name": "Upper A (Deload)",
+          "focus": "Recovery pump + mobility",
+          "exercises": [
+            {
+              "name": "Dumbbell Bench Press",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 5; easy pace"
+            },
+            {
+              "name": "One-Arm Dumbbell Row",
+              "sets": 2,
+              "reps": "8-12/side",
+              "notes": "RIR 5"
+            },
+            {
+              "name": "Dumbbell Lateral Raise",
+              "sets": 2,
+              "reps": "10-12",
+              "notes": "RIR 5"
+            }
+          ],
+          "estimated_duration_mins": 35
+        },
+        {
+          "day_number": 2,
+          "type": "training",
+          "name": "Lower A (Deload)",
+          "focus": "Recovery pump",
+          "exercises": [
+            {
+              "name": "Goblet Squat",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 5"
+            },
+            {
+              "name": "Dumbbell Romanian Deadlift",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 5"
+            },
+            {
+              "name": "Dumbbell Calf Raise",
+              "sets": 2,
+              "reps": "10-12",
+              "notes": "RIR 5"
+            }
+          ],
+          "estimated_duration_mins": 35
+        },
+        {
+          "day_number": 3,
+          "type": "rest",
+          "name": "Rest",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 4,
+          "type": "training",
+          "name": "Upper B (Deload)",
+          "focus": "Recovery pump",
+          "exercises": [
+            {
+              "name": "Dumbbell Overhead Press",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 5"
+            },
+            {
+              "name": "Chest-Supported DB Row or Bent-Over DB Row",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 5"
+            },
+            {
+              "name": "Dumbbell Rear Delt Fly",
+              "sets": 2,
+              "reps": "10-12",
+              "notes": "RIR 5"
+            }
+          ],
+          "estimated_duration_mins": 35
+        },
+        {
+          "day_number": 5,
+          "type": "training",
+          "name": "Lower B (Deload)",
+          "focus": "Recovery pump",
+          "exercises": [
+            {
+              "name": "Dumbbell Hip Thrust or Glute Bridge",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 5"
+            },
+            {
+              "name": "Reverse Lunge",
+              "sets": 1,
+              "reps": "8-12/side",
+              "notes": "RIR 5"
+            },
+            {
+              "name": "Side Plank",
+              "sets": 2,
+              "reps": "25-40s/side",
+              "notes": "Easy"
+            }
+          ],
+          "estimated_duration_mins": 30
+        },
+        {
+          "day_number": 6,
+          "type": "training",
+          "name": "Upper C (Deload Arms)",
+          "focus": "Arms recovery pump",
+          "exercises": [
+            {
+              "name": "Alternating Dumbbell Curl",
+              "sets": 2,
+              "reps": "10-12/side",
+              "notes": "RIR 5"
+            },
+            {
+              "name": "Close-Grip Dumbbell Press",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 5"
+            },
+            {
+              "name": "Overhead Dumbbell Triceps Extension",
+              "sets": 2,
+              "reps": "10-12",
+              "notes": "RIR 5"
+            }
+          ],
+          "estimated_duration_mins": 35
+        },
+        {
+          "day_number": 7,
+          "type": "training",
+          "name": "Lower C (Deload Legs)",
+          "focus": "Legs recovery pump",
+          "exercises": [
+            {
+              "name": "Bulgarian Split Squat",
+              "sets": 1,
+              "reps": "8-12/side",
+              "notes": "RIR 5"
+            },
+            {
+              "name": "Dumbbell Sumo Squat",
+              "sets": 2,
+              "reps": "8-12",
+              "notes": "RIR 5"
+            },
+            {
+              "name": "Dumbbell Calf Raise",
+              "sets": 2,
+              "reps": "10-12",
+              "notes": "RIR 5"
+            }
+          ],
+          "estimated_duration_mins": 30
+        }
+      ]
+    }
+  ],
+  "progress": {
+    "completed_days": [],
+    "current_week": 1,
+    "started_at": null
+  }
+}

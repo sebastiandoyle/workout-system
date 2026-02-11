@@ -1,22 +1,11 @@
-# Output files
-output.mp3
-*.wav
-*.aiff
-
-# Generated clips (regenerated on run)
-clips/
-
-# Temp files
-temp_*.wav
-temp_*.aiff
-
-# macOS
-.DS_Store
-
-# Python
 __pycache__/
 *.pyc
-
-# IDE
-.vscode/
-.idea/
+*.mp3
+*.wav
+*.m4a
+clips/
+demos/
+samples/
+audio_examples/
+output.*
+temp_*

@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Industrial Techno Demos</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #0a0a0a;
+            color: #fff;
+        }
+        h1 { color: #ff0066; margin-bottom: 10px; }
+        p.subtitle { color: #888; margin-top: 0; margin-bottom: 30px; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        @media (max-width: 600px) {
+            .grid { grid-template-columns: 1fr; }
+        }
+
+        .demo-card {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            border: 2px solid #333;
+            border-radius: 12px;
+            padding: 20px;
+            transition: all 0.2s;
+        }
+        .demo-card:hover {
+            border-color: #ff0066;
+        }
+        .demo-card.playing {
+            border-color: #00ff88;
+            box-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+        }
+        .demo-card.selected {
+            background: linear-gradient(135deg, #1a2e1a 0%, #163e16 100%);
+            border-color: #00ff88;
+        }
+
+        .demo-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 12px;
+        }
+
+        .demo-num {
+            font-size: 28px;
+            font-weight: bold;
+            color: #ff0066;
+            min-width: 40px;
+        }
+
+        .demo-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .demo-desc {
+            font-size: 13px;
+            color: #aaa;
+            line-height: 1.5;
+            margin-bottom: 15px;
+        }
+
+        .demo-technique {
+            font-size: 11px;
+            color: #666;
+            font-style: italic;
+            margin-bottom: 15px;
+        }
+
+        .demo-controls {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+        }
+
+        button.play-btn {
+            padding: 10px 20px;
+            font-size: 14px;
+            font-weight: bold;
+            background: #ff0066;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        button.play-btn:hover { background: #cc0052; }
+        button.play-btn.playing {
+            background: #00ff88;
+            color: #000;
+        }
+
+        button.select-btn {
+            padding: 10px 15px;
+            font-size: 12px;
+            background: #333;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        button.select-btn:hover { background: #444; }
+        button.select-btn.selected {
+            background: #00ff88;
+            color: #000;
+        }
+
+        .controls-bar {
+            margin-top: 30px;
+            padding: 20px;
+            background: #1a1a1a;
+            border-radius: 12px;
+        }
+        .controls-bar h3 {
+            margin: 0 0 15px 0;
+            color: #00ff88;
+        }
+        .selected-list {
+            color: #ccc;
+            margin-bottom: 15px;
+            min-height: 24px;
+            font-size: 14px;
+        }
+        .button-row {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        button.action {
+            padding: 12px 25px;
+            font-size: 14px;
+            font-weight: bold;
+            background: #ff0066;
+            color: #fff;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        button.action:hover { background: #cc0052; }
+        button.action.secondary {
+            background: #333;
+        }
+        button.action.secondary:hover { background: #444; }
+
+        .instructions {
+            margin-top: 20px;
+            padding: 15px;
+            background: #1a1a1a;
+            border-radius: 8px;
+            font-size: 13px;
+            color: #888;
+            line-height: 1.6;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #ff0066;
+            text-decoration: none;
+        }
+        .back-link:hover { text-decoration: underline; }
+
+        .progress-bar {
+            height: 4px;
+            background: #333;
+            border-radius: 2px;
+            margin-top: 10px;
+            overflow: hidden;
+        }
+        .progress-bar .fill {
+            height: 100%;
+            background: #00ff88;
+            width: 0%;
+            transition: width 0.1s;
+        }
+    </style>
+</head>
+<body>
+    <a href="/" class="back-link">&larr; Back to Generator</a>
+
+    <h1>Industrial Techno Demos</h1>
+    <p class="subtitle">Audition different industrial/cyberpunk sounds. Click play, then select your favorites.</p>
+
+    <div class="grid">
+        <div class="demo-card" data-demo="01_gabber_assault">
+            <div class="demo-header">
+                <div class="demo-num">01</div>
+                <div class="demo-title">Gabber Assault</div>
+            </div>
+            <div class="demo-desc">Heavy distorted kicks with pitch bend replacing standard kick. Classic hardcore gabber sound.</div>
+            <div class="demo-technique">Sox pitch bend + multi-stage overdrive</div>
+            <div class="demo-controls">
+                <button class="play-btn" onclick="playDemo(this)">Play</button>
+                <button class="select-btn" onclick="toggleSelect(this)">Select</button>
+            </div>
+            <div class="progress-bar"><div class="fill"></div></div>
+        </div>
+
+        <div class="demo-card" data-demo="02_acid_crawl">
+            <div class="demo-header">
+                <div class="demo-num">02</div>
+                <div class="demo-title">Acid Crawl</div>
+            </div>
+            <div class="demo-desc">303-style squelchy bass line layered over the beat. Classic acid rave sound.</div>
+            <div class="demo-technique">FM synthesis + filter sweep + distortion</div>
+            <div class="demo-controls">
+                <button class="play-btn" onclick="playDemo(this)">Play</button>
+                <button class="select-btn" onclick="toggleSelect(this)">Select</button>
+            </div>
+            <div class="progress-bar"><div class="fill"></div></div>
+        </div>
+
+        <div class="demo-card" data-demo="03_industrial_grind">
+            <div class="demo-header">
+                <div class="demo-num">03</div>
+                <div class="demo-title">Industrial Grind</div>
+            </div>
+            <div class="demo-desc">Metallic noise texture layer with rhythmic gating. Adds grit and industrial edge.</div>
+            <div class="demo-technique">Filtered noise + distortion + tremolo</div>
+            <div class="demo-controls">
+                <button class="play-btn" onclick="playDemo(this)">Play</button>
+                <button class="select-btn" onclick="toggleSelect(this)">Select</button>
+            </div>
+            <div class="progress-bar"><div class="fill"></div></div>
+        </div>
+
+        <div class="demo-card" data-demo="04_dark_riser">
+            <div class="demo-header">
+                <div class="demo-num">04</div>
+                <div class="demo-title">Dark Riser</div>
+            </div>
+            <div class="demo-desc">Slow building tension sweep that grows throughout. Perfect for intensity buildup.</div>
+            <div class="demo-technique">Brown noise + highpass sweep + phaser</div>
+            <div class="demo-controls">
+                <button class="play-btn" onclick="playDemo(this)">Play</button>
+                <button class="select-btn" onclick="toggleSelect(this)">Select</button>
+            </div>
+            <div class="progress-bar"><div class="fill"></div></div>
+        </div>
+
+        <div class="demo-card" data-demo="05_cyberpunk_stab">
+            <div class="demo-header">
+                <div class="demo-num">05</div>
+                <div class="demo-title">Cyberpunk Stab</div>
+            </div>
+            <div class="demo-desc">Aggressive synth stabs hitting on offbeats. Detuned saws with heavy distortion.</div>
+            <div class="demo-technique">Detuned saw waves + distortion + reverb</div>
+            <div class="demo-controls">
+                <button class="play-btn" onclick="playDemo(this)">Play</button>
+                <button class="select-btn" onclick="toggleSelect(this)">Select</button>
+            </div>
+            <div class="progress-bar"><div class="fill"></div></div>
+        </div>
+
+        <div class="demo-card" data-demo="06_machine_pulse">
+            <div class="demo-header">
+                <div class="demo-num">06</div>
+                <div class="demo-title">Machine Pulse</div>
+            </div>
+            <div class="demo-desc">Rhythmic tremolo bass synced to 16th notes. Hypnotic, relentless pulse.</div>
+            <div class="demo-technique">Sub sine + tremolo + compression</div>
+            <div class="demo-controls">
+                <button class="play-btn" onclick="playDemo(this)">Play</button>
+                <button class="select-btn" onclick="toggleSelect(this)">Select</button>
+            </div>
+            <div class="progress-bar"><div class="fill"></div></div>
+        </div>
+
+        <div class="demo-card" data-demo="07_dystopia_pad">
+            <div class="demo-header">
+                <div class="demo-num">07</div>
+                <div class="demo-title">Dystopia Pad</div>
+            </div>
+            <div class="demo-desc">Dark ambient texture underneath everything. Pre-distortion reverb technique.</div>
+            <div class="demo-technique">FM pad + reverb-before-distortion</div>
+            <div class="demo-controls">
+                <button class="play-btn" onclick="playDemo(this)">Play</button>
+                <button class="select-btn" onclick="toggleSelect(this)">Select</button>
+            </div>
+            <div class="progress-bar"><div class="fill"></div></div>
+        </div>
+
+        <div class="demo-card" data-demo="08_pump_grind">
+            <div class="demo-header">
+                <div class="demo-num">08</div>
+                <div class="demo-title">Pump & Grind</div>
+            </div>
+            <div class="demo-desc">Sidechain-style pumping effect synced to kicks. Creates breathing rhythm.</div>
+            <div class="demo-technique">Volume envelope synced to kick pattern</div>
+            <div class="demo-controls">
+                <button class="play-btn" onclick="playDemo(this)">Play</button>
+                <button class="select-btn" onclick="toggleSelect(this)">Select</button>
+            </div>
+            <div class="progress-bar"><div class="fill"></div></div>
+        </div>
+
+        <div class="demo-card" data-demo="09_glitch_percussion">
+            <div class="demo-header">
+                <div class="demo-num">09</div>
+                <div class="demo-title">Glitch Percussion</div>
+            </div>
+            <div class="demo-desc">Metallic hits and clicks on offbeats. Glitchy, industrial percussion layer.</div>
+            <div class="demo-technique">Bit-crushed transients + delay</div>
+            <div class="demo-controls">
+                <button class="play-btn" onclick="playDemo(this)">Play</button>
+                <button class="select-btn" onclick="toggleSelect(this)">Select</button>
+            </div>
+            <div class="progress-bar"><div class="fill"></div></div>
+        </div>
+
+        <div class="demo-card" data-demo="10_sub_terror">
+            <div class="demo-header">
+                <div class="demo-num">10</div>
+                <div class="demo-title">Sub Terror</div>
+            </div>
+            <div class="demo-desc">Deep sub drops on phrase changes. Heavy impact at section boundaries.</div>
+            <div class="demo-technique">Pitch-bent sub + heavy compression</div>
+            <div class="demo-controls">
+                <button class="play-btn" onclick="playDemo(this)">Play</button>
+                <button class="select-btn" onclick="toggleSelect(this)">Select</button>
+            </div>
+            <div class="progress-bar"><div class="fill"></div></div>
+        </div>
+
+        <div class="demo-card" data-demo="11_noise_wall">
+            <div class="demo-header">
+                <div class="demo-num">11</div>
+                <div class="demo-title">Noise Wall</div>
+            </div>
+            <div class="demo-desc">Controlled chaos noise bursts at phrase ends. Fill-style intensity.</div>
+            <div class="demo-technique">Gated noise + bandpass + distortion</div>
+            <div class="demo-controls">
+                <button class="play-btn" onclick="playDemo(this)">Play</button>
+                <button class="select-btn" onclick="toggleSelect(this)">Select</button>
+            </div>
+            <div class="progress-bar"><div class="fill"></div></div>
+        </div>
+
+        <div class="demo-card" data-demo="12_full_industrial">
+            <div class="demo-header">
+                <div class="demo-num">12</div>
+                <div class="demo-title">Full Industrial</div>
+            </div>
+            <div class="demo-desc">Everything combined: gabber kick + acid bass + noise texture. The full treatment.</div>
+            <div class="demo-technique">All elements mixed together</div>
+            <div class="demo-controls">
+                <button class="play-btn" onclick="playDemo(this)">Play</button>
+                <button class="select-btn" onclick="toggleSelect(this)">Select</button>
+            </div>
+            <div class="progress-bar"><div class="fill"></div></div>
+        </div>
+    </div>
+
+    <div class="controls-bar">
+        <h3>Your Selection</h3>
+        <div class="selected-list" id="selectedList">No demos selected yet. Click "Select" on demos you like.</div>
+        <div class="button-row">
+            <button class="action secondary" onclick="playAllSelected()">Play All Selected</button>
+            <button class="action secondary" onclick="clearSelection()">Clear Selection</button>
+            <button class="action" onclick="copySelection()">Copy Selection</button>
+        </div>
+    </div>
+
+    <div class="instructions">
+        <strong>How to use:</strong><br>
+        1. Click "Play" on each demo to hear the industrial element layered over the beat<br>
+        2. Click "Select" on demos you like<br>
+        3. Click "Copy Selection" to copy the list of selected demos<br>
+        4. Tell me which numbers you chose (e.g., "I like 1, 3, 5, and 12") and I'll integrate them into the workout generator
+    </div>
+
+    <script>
+        let currentAudio = null;
+        let currentCard = null;
+        let selected = new Set();
+        let progressInterval = null;
+
+        function playDemo(btn) {
+            const card = btn.closest('.demo-card');
+            const demo = card.dataset.demo;
+
+            // Check if clicking the same card that's playing - toggle stop
+            const isSameCard = currentCard === card;
+            const isPlaying = currentAudio && !currentAudio.paused;
+
+            // Stop current audio if playing
+            if (currentAudio) {
+                currentAudio.pause();
+                currentAudio.currentTime = 0;
+            }
+            if (currentCard) {
+                currentCard.classList.remove('playing');
+                currentCard.querySelector('.play-btn').textContent = 'Play';
+                currentCard.querySelector('.play-btn').classList.remove('playing');
+                currentCard.querySelector('.progress-bar .fill').style.width = '0%';
+            }
+            if (progressInterval) {
+                clearInterval(progressInterval);
+                progressInterval = null;
+            }
+
+            // If clicking the same card that was playing, just stop (toggle off)
+            if (isSameCard && isPlaying) {
+                currentAudio = null;
+                currentCard = null;
+                return;
+            }
+
+            // Play new audio
+            currentAudio = new Audio('/demos/' + demo + '.mp3');
+            currentCard = card;
+
+            card.classList.add('playing');
+            btn.textContent = 'Stop';
+            btn.classList.add('playing');
+
+            currentAudio.play();
+
+            // Progress bar
+            progressInterval = setInterval(() => {
+                if (currentAudio && currentAudio.duration) {
+                    const pct = (currentAudio.currentTime / currentAudio.duration) * 100;
+                    card.querySelector('.progress-bar .fill').style.width = pct + '%';
+                }
+            }, 100);
+
+            currentAudio.onended = () => {
+                card.classList.remove('playing');
+                btn.textContent = 'Play';
+                btn.classList.remove('playing');
+                card.querySelector('.progress-bar .fill').style.width = '0%';
+                clearInterval(progressInterval);
+                currentAudio = null;
+                currentCard = null;
+            };
+        }
+
+        function toggleSelect(btn) {
+            const card = btn.closest('.demo-card');
+            const demo = card.dataset.demo;
+
+            if (selected.has(demo)) {
+                selected.delete(demo);
+                card.classList.remove('selected');
+                btn.classList.remove('selected');
+                btn.textContent = 'Select';
+            } else {
+                selected.add(demo);
+                card.classList.add('selected');
+                btn.classList.add('selected');
+                btn.textContent = 'Selected';
+            }
+            updateSelectedList();
+        }
+
+        function updateSelectedList() {
+            const list = document.getElementById('selectedList');
+            if (selected.size === 0) {
+                list.textContent = 'No demos selected yet. Click "Select" on demos you like.';
+            } else {
+                const items = Array.from(selected).sort().map(demo => {
+                    const card = document.querySelector(`[data-demo="${demo}"]`);
+                    const num = demo.split('_')[0];
+                    const title = card.querySelector('.demo-title').textContent;
+                    return `${num}: ${title}`;
+                });
+                list.textContent = items.join(', ');
+            }
+        }
+
+        function playAllSelected() {
+            if (selected.size === 0) {
+                alert('No demos selected. Click "Select" on demos you like first.');
+                return;
+            }
+
+            const demos = Array.from(selected).sort();
+            let i = 0;
+
+            function playNext() {
+                if (i >= demos.length) return;
+                const card = document.querySelector(`[data-demo="${demos[i]}"]`);
+                const btn = card.querySelector('.play-btn');
+                playDemo(btn);
+
+                currentAudio.onended = () => {
+                    card.classList.remove('playing');
+                    btn.textContent = 'Play';
+                    btn.classList.remove('playing');
+                    card.querySelector('.progress-bar .fill').style.width = '0%';
+                    clearInterval(progressInterval);
+                    i++;
+                    setTimeout(playNext, 500);
+                };
+            }
+            playNext();
+        }
+
+        function clearSelection() {
+            selected.clear();
+            document.querySelectorAll('.demo-card').forEach(card => {
+                card.classList.remove('selected');
+                card.querySelector('.select-btn').classList.remove('selected');
+                card.querySelector('.select-btn').textContent = 'Select';
+            });
+            updateSelectedList();
+        }
+
+        function copySelection() {
+            if (selected.size === 0) {
+                alert('No demos selected. Click "Select" on demos you like first.');
+                return;
+            }
+
+            const items = Array.from(selected).sort().map(demo => {
+                const card = document.querySelector(`[data-demo="${demo}"]`);
+                const num = demo.split('_')[0];
+                const title = card.querySelector('.demo-title').textContent;
+                return `${num} - ${title}`;
+            });
+
+            const text = "Selected industrial demos:\n" + items.join('\n');
+            navigator.clipboard.writeText(text).then(() => {
+                alert('Selection copied to clipboard!');
+            });
+        }
+    </script>
+</body>
+</html>

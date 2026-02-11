@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Workout Generator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #1a1a1a;
+            color: #fff;
+        }
+        h1 {
+            color: #00ff88;
+            margin-bottom: 10px;
+        }
+        p.subtitle {
+            color: #888;
+            margin-top: 0;
+            margin-bottom: 30px;
+        }
+        textarea {
+            width: 100%;
+            height: 120px;
+            padding: 15px;
+            font-size: 16px;
+            font-family: inherit;
+            border: 2px solid #333;
+            border-radius: 8px;
+            background: #222;
+            color: #fff;
+            resize: vertical;
+        }
+        textarea:focus {
+            outline: none;
+            border-color: #00ff88;
+        }
+        textarea::placeholder {
+            color: #666;
+        }
+        button {
+            width: 100%;
+            padding: 15px;
+            font-size: 18px;
+            font-weight: bold;
+            background: #00ff88;
+            color: #000;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 15px;
+            transition: background 0.2s;
+        }
+        button:hover {
+            background: #00cc6a;
+        }
+        button:disabled {
+            background: #555;
+            color: #888;
+            cursor: wait;
+        }
+        #status {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 8px;
+            background: #222;
+            border: 1px solid #333;
+        }
+        #status.error {
+            border-color: #ff4444;
+            background: #2a1a1a;
+        }
+        #status.success {
+            border-color: #00ff88;
+            background: #1a2a1a;
+        }
+        .hidden {
+            display: none;
+        }
+        #audioSection {
+            margin-top: 20px;
+        }
+        audio {
+            width: 100%;
+            margin-top: 10px;
+        }
+        .download-btn {
+            background: #333;
+            color: #fff;
+            margin-top: 10px;
+        }
+        .download-btn:hover {
+            background: #444;
+        }
+        #workoutDetails {
+            margin-top: 20px;
+            padding: 15px;
+            background: #222;
+            border-radius: 8px;
+            border: 1px solid #333;
+        }
+        #workoutDetails h3 {
+            margin: 0 0 10px 0;
+            color: #00ff88;
+        }
+        #workoutDetails ul {
+            margin: 0;
+            padding-left: 20px;
+            color: #ccc;
+        }
+        #workoutDetails li {
+            margin: 5px 0;
+        }
+        .spinner {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 2px solid #888;
+            border-top-color: #00ff88;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        .examples {
+            margin-top: 30px;
+            padding: 15px;
+            background: #222;
+            border-radius: 8px;
+            border: 1px solid #333;
+        }
+        .examples h4 {
+            margin: 0 0 10px 0;
+            color: #888;
+            font-size: 14px;
+        }
+        .example-btn {
+            display: inline-block;
+            padding: 8px 12px;
+            margin: 5px 5px 5px 0;
+            background: #333;
+            border: none;
+            border-radius: 6px;
+            color: #fff;
+            font-size: 13px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .example-btn:hover {
+            background: #444;
+        }
+        .voice-select {
+            margin-top: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .voice-select label {
+            color: #888;
+            font-size: 14px;
+        }
+        .voice-select select {
+            flex: 1;
+            padding: 10px 15px;
+            font-size: 14px;
+            font-family: inherit;
+            border: 2px solid #333;
+            border-radius: 8px;
+            background: #222;
+            color: #fff;
+            cursor: pointer;
+        }
+        .voice-select select:focus {
+            outline: none;
+            border-color: #00ff88;
+        }
+    </style>
+</head>
+<body>
+    <h1>Workout Generator</h1>
+    <p class="subtitle">Describe your workout and get beat-synced audio guidance.</p>
+
+    <textarea id="description" placeholder="Example: 10 push-ups, 12 squats, 30 second plank"></textarea>
+
+    <div class="voice-select">
+        <label>Voice:</label>
+        <select id="voiceProvider">
+            <option value="elevenlabs" selected>ElevenLabs (Premium)</option>
+            <option value="samantha">Samantha (macOS)</option>
+        </select>
+    </div>
+
+    <button id="generateBtn" onclick="generate()">Generate Workout</button>
+
+    <div id="status" class="hidden"></div>
+
+    <div id="audioSection" class="hidden">
+        <audio id="player" controls>
+            <source id="audioSource" src="" type="audio/mpeg">
+        </audio>
+        <button class="download-btn" onclick="download()">Download MP3</button>
+    </div>
+
+    <div id="workoutDetails" class="hidden">
+        <h3 id="workoutName"></h3>
+        <ul id="workoutSections"></ul>
+    </div>
+
+    <div class="examples">
+        <h4>Quick examples:</h4>
+        <button class="example-btn" onclick="setExample('10 push-ups, 10 squats, 30 second plank')">Basic Circuit</button>
+        <button class="example-btn" onclick="setExample('20 jumping jacks, 15 burpees, 10 mountain climbers')">Cardio Blast</button>
+        <button class="example-btn" onclick="setExample('12 lunges each leg, 20 crunches, 45 second wall sit')">Lower Body</button>
+        <button class="example-btn" onclick="setExample('5 push-ups, 60 second plank')">Quick & Simple</button>
+    </div>
+
+    <script>
+        function setExample(text) {
+            document.getElementById('description').value = text;
+        }
+
+        function download() {
+            window.location.href = '/download?' + Date.now();
+        }
+
+        async function generate() {
+            const btn = document.getElementById('generateBtn');
+            const status = document.getElementById('status');
+            const audioSection = document.getElementById('audioSection');
+            const player = document.getElementById('player');
+            const audioSource = document.getElementById('audioSource');
+            const workoutDetails = document.getElementById('workoutDetails');
+            const description = document.getElementById('description').value;
+
+            if (!description.trim()) {
+                alert('Please enter a workout description');
+                return;
+            }
+
+            btn.disabled = true;
+            btn.textContent = 'Generating...';
+            status.className = '';
+            status.innerHTML = '<span class="spinner"></span>Generating workout with AI...';
+            audioSection.className = 'hidden';
+            workoutDetails.className = 'hidden';
+
+            try {
+                const response = await fetch('/generate', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({
+                        description,
+                        voice_provider: document.getElementById('voiceProvider').value
+                    })
+                });
+
+                const data = await response.json();
+
+                if (data.error) {
+                    status.className = 'error';
+                    status.innerHTML = 'Error: ' + data.error;
+                } else {
+                    status.className = 'success';
+                    status.innerHTML = 'Workout ready!';
+
+                    // Show audio player with cache-busting
+                    audioSource.src = '/audio?' + Date.now();
+                    player.load();
+                    audioSection.className = '';
+
+                    // Show workout details
+                    document.getElementById('workoutName').textContent = data.workout.name;
+                    const sectionsList = document.getElementById('workoutSections');
+                    sectionsList.innerHTML = '';
+
+                    for (const section of data.workout.sections) {
+                        const li = document.createElement('li');
+                        if (section.type === 'exercise') {
+                            if (section.hold_beats) {
+                                const seconds = Math.round(section.hold_beats * (60 / data.workout.bpm));
+                                li.textContent = `${section.name} (${seconds}s hold)`;
+                            } else {
+                                li.textContent = `${section.name} (${section.reps} reps)`;
+                            }
+                        } else if (section.type === 'rest') {
+                            li.textContent = 'Rest';
+                            li.style.color = '#888';
+                        } else if (section.type === 'intro') {
+                            li.textContent = 'Intro';
+                            li.style.color = '#888';
+                        } else if (section.type === 'cooldown') {
+                            li.textContent = 'Cooldown';
+                            li.style.color = '#888';
+                        }
+                        sectionsList.appendChild(li);
+                    }
+                    workoutDetails.className = '';
+                }
+            } catch (err) {
+                status.className = 'error';
+                status.innerHTML = 'Error: ' + err.message;
+            }
+
+            btn.disabled = false;
+            btn.textContent = 'Generate Workout';
+        }
+    </script>
+</body>
+</html>

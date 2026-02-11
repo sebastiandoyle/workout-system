@@ -1,0 +1,45 @@
+{
+  "name": "Test Workout",
+  "bpm": 132,
+  "audio_settings": {
+    "voice": "Samantha",
+    "voice_rate": 155,
+    "beat_volume": 0.45,
+    "tone_volume": 0.5,
+    "voice_provider": "elevenlabs"
+  },
+  "sections": [
+    {
+      "type": "intro",
+      "duration_beats": 16,
+      "elements": [
+        {"beat": 0, "text": "Test workout starting"},
+        {"beat": 8, "text": "Here we go"}
+      ]
+    },
+    {
+      "type": "exercise",
+      "name": "Push-ups",
+      "reps": 3,
+      "phases": [
+        {"name": "down", "beats": 4, "tone_freq": 200, "voice_cue": "Down"},
+        {"name": "up", "beats": 2, "tone_freq": 400, "voice_cue": "Up"},
+        {"name": "hold", "beats": 2, "tone_freq": 0, "voice_cue": ""}
+      ],
+      "intro": {
+        "duration_beats": 8,
+        "elements": [
+          {"beat": 0, "text": "Push-ups"},
+          {"beat": 4, "text": "Go"}
+        ]
+      },
+      "form_cues": [],
+      "outro": {
+        "duration_beats": 4,
+        "elements": [
+          {"beat": 0, "text": "Done"}
+        ]
+      }
+    }
+  ]
+}

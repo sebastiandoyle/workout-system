@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Your Plan - Workout Generator</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #1a1a1a;
+            color: #fff;
+        }
+        h1 {
+            color: #00ff88;
+            margin-bottom: 10px;
+        }
+        p.subtitle {
+            color: #888;
+            margin-top: 0;
+            margin-bottom: 30px;
+        }
+        .nav-link {
+            color: #00ff88;
+            text-decoration: none;
+            font-size: 14px;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+        .nav-link:hover {
+            text-decoration: underline;
+        }
+        .question {
+            margin-bottom: 30px;
+        }
+        .question h3 {
+            color: #fff;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+        .options {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .option {
+            flex: 1 1 calc(50% - 5px);
+            min-width: 120px;
+            padding: 15px;
+            background: #222;
+            border: 2px solid #333;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s;
+            text-align: center;
+        }
+        .option:hover {
+            border-color: #555;
+            background: #2a2a2a;
+        }
+        .option.selected {
+            border-color: #00ff88;
+            background: #1a2a1a;
+        }
+        .option .icon {
+            font-size: 24px;
+            margin-bottom: 8px;
+        }
+        .option .label {
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+        .option .desc {
+            font-size: 12px;
+            color: #888;
+        }
+        .days-options {
+            display: flex;
+            gap: 8px;
+        }
+        .days-options .option {
+            flex: 1;
+            min-width: auto;
+            padding: 12px 8px;
+        }
+        .duration-options {
+            display: flex;
+            gap: 8px;
+        }
+        .duration-options .option {
+            flex: 1;
+            min-width: auto;
+        }
+        button.generate {
+            width: 100%;
+            padding: 18px;
+            font-size: 18px;
+            font-weight: bold;
+            background: #00ff88;
+            color: #000;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: background 0.2s;
+        }
+        button.generate:hover {
+            background: #00cc6a;
+        }
+        button.generate:disabled {
+            background: #555;
+            color: #888;
+            cursor: not-allowed;
+        }
+        #status {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 8px;
+            background: #222;
+            border: 1px solid #333;
+            text-align: center;
+        }
+        #status.error {
+            border-color: #ff4444;
+            background: #2a1a1a;
+        }
+        .spinner {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 2px solid #888;
+            border-top-color: #00ff88;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        .hidden {
+            display: none;
+        }
+        .progress-bar {
+            height: 4px;
+            background: #333;
+            border-radius: 2px;
+            margin-bottom: 30px;
+            overflow: hidden;
+        }
+        .progress-bar .fill {
+            height: 100%;
+            background: #00ff88;
+            transition: width 0.3s ease;
+        }
+    </style>
+</head>
+<body>
+    <a href="/" class="nav-link">← Back to Quick Workout</a>
+
+    <h1>Create Your Plan</h1>
+    <p class="subtitle">Answer a few questions to get a personalized periodized workout plan.</p>
+
+    <div class="progress-bar">
+        <div class="fill" id="progressFill" style="width: 0%"></div>
+    </div>
+
+    <form id="onboardingForm">
+        <div class="question" data-field="goal">
+            <h3>What's your primary goal?</h3>
+            <div class="options">
+                <div class="option" data-value="build_muscle">
+                    <div class="icon">💪</div>
+                    <div class="label">Build Muscle</div>
+                    <div class="desc">Increase size and definition</div>
+                </div>
+                <div class="option" data-value="get_stronger">
+                    <div class="icon">🏋️</div>
+                    <div class="label">Get Stronger</div>
+                    <div class="desc">Lift heavier weights</div>
+                </div>
+                <div class="option" data-value="lose_fat">
+                    <div class="icon">🔥</div>
+                    <div class="label">Lose Fat</div>
+                    <div class="desc">Burn fat, keep muscle</div>
+                </div>
+                <div class="option" data-value="general_fitness">
+                    <div class="icon">⚡</div>
+                    <div class="label">General Fitness</div>
+                    <div class="desc">Overall health and energy</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="question" data-field="experience">
+            <h3>What's your experience level?</h3>
+            <div class="options">
+                <div class="option" data-value="beginner">
+                    <div class="icon">🌱</div>
+                    <div class="label">Beginner</div>
+                    <div class="desc">Less than 6 months</div>
+                </div>
+                <div class="option" data-value="intermediate">
+                    <div class="icon">🌿</div>
+                    <div class="label">Intermediate</div>
+                    <div class="desc">6 months to 2 years</div>
+                </div>
+                <div class="option" data-value="advanced">
+                    <div class="icon">🌳</div>
+                    <div class="label">Advanced</div>
+                    <div class="desc">2+ years consistent</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="question" data-field="days_per_week">
+            <h3>How many days per week can you train?</h3>
+            <div class="options days-options">
+                <div class="option" data-value="2">
+                    <div class="label">2</div>
+                </div>
+                <div class="option" data-value="3">
+                    <div class="label">3</div>
+                </div>
+                <div class="option" data-value="4">
+                    <div class="label">4</div>
+                </div>
+                <div class="option" data-value="5">
+                    <div class="label">5</div>
+                </div>
+                <div class="option" data-value="6">
+                    <div class="label">6</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="question" data-field="equipment">
+            <h3>What equipment do you have access to?</h3>
+            <div class="options">
+                <div class="option" data-value="gym">
+                    <div class="icon">🏢</div>
+                    <div class="label">Full Gym</div>
+                    <div class="desc">Barbells, machines, cables</div>
+                </div>
+                <div class="option" data-value="home_dumbbells">
+                    <div class="icon">🏠</div>
+                    <div class="label">Home Dumbbells</div>
+                    <div class="desc">Dumbbells and bench</div>
+                </div>
+                <div class="option" data-value="bodyweight">
+                    <div class="icon">🤸</div>
+                    <div class="label">Bodyweight</div>
+                    <div class="desc">No equipment needed</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="question" data-field="duration_weeks">
+            <h3>How long should your program be?</h3>
+            <div class="options duration-options">
+                <div class="option" data-value="4">
+                    <div class="label">4 weeks</div>
+                    <div class="desc">Quick start</div>
+                </div>
+                <div class="option" data-value="6">
+                    <div class="label">6 weeks</div>
+                    <div class="desc">Short cycle</div>
+                </div>
+                <div class="option" data-value="8">
+                    <div class="label">8 weeks</div>
+                    <div class="desc">Standard</div>
+                </div>
+                <div class="option" data-value="12">
+                    <div class="label">12 weeks</div>
+                    <div class="desc">Full program</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="question" data-field="notes">
+            <h3>Anything else we should know? (optional)</h3>
+            <textarea id="notesInput" name="notes" placeholder="Any preferences, injuries to work around, specific goals, equipment limitations, etc." rows="3" style="width: 100%; padding: 12px; background: #222; border: 2px solid #333; border-radius: 8px; color: #fff; font-family: inherit; font-size: 14px; resize: vertical;"></textarea>
+        </div>
+
+        <button type="submit" class="generate" id="generateBtn" disabled>Generate My Plan</button>
+    </form>
+
+    <div id="status" class="hidden"></div>
+
+    <script>
+        const formData = {
+            goal: null,
+            experience: null,
+            days_per_week: null,
+            equipment: null,
+            duration_weeks: null,
+            notes: ''
+        };
+
+        // Fields required for form completion (notes is optional)
+        const requiredFields = ['goal', 'experience', 'days_per_week', 'equipment', 'duration_weeks'];
+
+        // Handle option clicks
+        document.querySelectorAll('.question').forEach(question => {
+            const field = question.dataset.field;
+            question.querySelectorAll('.option').forEach(option => {
+                option.addEventListener('click', () => {
+                    // Deselect others in this question
+                    question.querySelectorAll('.option').forEach(o => o.classList.remove('selected'));
+                    // Select this one
+                    option.classList.add('selected');
+                    // Store value
+                    let value = option.dataset.value;
+                    if (field === 'days_per_week' || field === 'duration_weeks') {
+                        value = parseInt(value);
+                    }
+                    formData[field] = value;
+                    updateProgress();
+                });
+            });
+        });
+
+        function updateProgress() {
+            const filled = requiredFields.filter(f => formData[f] !== null).length;
+            const percent = (filled / requiredFields.length) * 100;
+            document.getElementById('progressFill').style.width = percent + '%';
+
+            // Enable button when all required fields are filled
+            document.getElementById('generateBtn').disabled = filled < requiredFields.length;
+        }
+
+        // Handle notes textarea
+        document.getElementById('notesInput').addEventListener('input', (e) => {
+            formData.notes = e.target.value.trim();
+        });
+
+        document.getElementById('onboardingForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+
+            const btn = document.getElementById('generateBtn');
+            const status = document.getElementById('status');
+
+            btn.disabled = true;
+            btn.textContent = 'Generating...';
+            status.className = '';
+            status.innerHTML = '<span class="spinner"></span>Creating your personalized plan with AI...';
+
+            try {
+                const response = await fetch('/plan/generate', {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify(formData)
+                });
+
+                const data = await response.json();
+
+                if (data.error) {
+                    status.className = 'error';
+                    status.innerHTML = 'Error: ' + data.error;
+                    btn.disabled = false;
+                    btn.textContent = 'Generate My Plan';
+                } else {
+                    // Redirect to calendar view
+                    window.location.href = '/plan/calendar';
+                }
+            } catch (err) {
+                status.className = 'error';
+                status.innerHTML = 'Error: ' + err.message;
+                btn.disabled = false;
+                btn.textContent = 'Generate My Plan';
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,246 @@
+{
+  "id": "2e57d784",
+  "created_at": "2026-02-05T17:23:59.385866",
+  "questionnaire": {
+    "goal": "build_muscle",
+    "experience": "intermediate",
+    "days_per_week": 6,
+    "equipment": "home_dumbbells",
+    "duration_weeks": 12
+  },
+  "macrocycle": {
+    "name": "12-Week Aesthetic Muscle Program",
+    "duration_weeks": 12,
+    "goal": "Build muscle size and improve aesthetics"
+  },
+  "mesocycles": [
+    {
+      "name": "Accumulation Phase",
+      "phase_type": "accumulation",
+      "focus": "Hypertrophy - Building muscle volume",
+      "weeks": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "intensity_range": "65-75%",
+      "rep_range": "8-12",
+      "rest_seconds": "60-90",
+      "description": "Focus on high volume training with dumbbells to build muscle size"
+    },
+    {
+      "name": "Intensification Phase",
+      "phase_type": "intensification",
+      "focus": "Strength - Increasing weight lifted",
+      "weeks": [
+        5,
+        6,
+        7
+      ],
+      "intensity_range": "75-85%",
+      "rep_range": "5-8",
+      "rest_seconds": "120-180",
+      "description": "Increase the intensity with lower reps to build strength"
+    },
+    {
+      "name": "Realization Phase",
+      "phase_type": "realization",
+      "focus": "Peak strength and aesthetics",
+      "weeks": [
+        8,
+        9,
+        10
+      ],
+      "intensity_range": "85-95%",
+      "rep_range": "3-5",
+      "rest_seconds": "180-300",
+      "description": "Focus on peak performance and showcasing muscle definition"
+    },
+    {
+      "name": "Deload Phase",
+      "phase_type": "deload",
+      "focus": "Recovery and adaptation",
+      "weeks": [
+        11,
+        12
+      ],
+      "intensity_range": "50-60%",
+      "rep_range": "8-12",
+      "rest_seconds": "60",
+      "description": "Reduce intensity and volume to recover and consolidate gains"
+    }
+  ],
+  "microcycles": [
+    {
+      "week_number": 1,
+      "mesocycle_index": 0,
+      "theme": "Foundation",
+      "days": [
+        {
+          "day_number": 1,
+          "type": "training",
+          "name": "Upper Body Push",
+          "focus": "Chest, shoulders, triceps",
+          "exercises": [
+            {
+              "name": "Dumbbell Bench Press",
+              "sets": 4,
+              "reps": "10",
+              "notes": "Control the negative"
+            },
+            {
+              "name": "Dumbbell Shoulder Press",
+              "sets": 3,
+              "reps": "12",
+              "notes": "Full range of motion"
+            },
+            {
+              "name": "Tricep Kickbacks",
+              "sets": 3,
+              "reps": "12",
+              "notes": "Squeeze at the top"
+            }
+          ],
+          "estimated_duration_mins": 45
+        },
+        {
+          "day_number": 2,
+          "type": "training",
+          "name": "Lower Body",
+          "focus": "Quads, hamstrings, calves",
+          "exercises": [
+            {
+              "name": "Dumbbell Squats",
+              "sets": 4,
+              "reps": "10",
+              "notes": "Keep core tight"
+            },
+            {
+              "name": "Dumbbell Lunges",
+              "sets": 3,
+              "reps": "12",
+              "notes": "Alternate legs"
+            },
+            {
+              "name": "Calf Raises",
+              "sets": 3,
+              "reps": "15",
+              "notes": "Pause at the top"
+            }
+          ],
+          "estimated_duration_mins": 45
+        },
+        {
+          "day_number": 3,
+          "type": "training",
+          "name": "Upper Body Pull",
+          "focus": "Back, biceps",
+          "exercises": [
+            {
+              "name": "Bent-over Dumbbell Rows",
+              "sets": 4,
+              "reps": "10",
+              "notes": "Squeeze shoulder blades"
+            },
+            {
+              "name": "Dumbbell Bicep Curls",
+              "sets": 3,
+              "reps": "12",
+              "notes": "Keep elbows in"
+            },
+            {
+              "name": "Face Pulls (band)",
+              "sets": 3,
+              "reps": "15",
+              "notes": "Focus on rear delts"
+            }
+          ],
+          "estimated_duration_mins": 45
+        },
+        {
+          "day_number": 4,
+          "type": "rest",
+          "name": "Rest Day",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 5,
+          "type": "training",
+          "name": "Full Body Circuit",
+          "focus": "Overall conditioning",
+          "exercises": [
+            {
+              "name": "Dumbbell Deadlifts",
+              "sets": 3,
+              "reps": "10",
+              "notes": "Keep back straight"
+            },
+            {
+              "name": "Push-ups",
+              "sets": 3,
+              "reps": "15",
+              "notes": "Chest to ground"
+            },
+            {
+              "name": "Plank",
+              "sets": 3,
+              "reps": "30s hold",
+              "notes": "Engage core"
+            }
+          ],
+          "estimated_duration_mins": 45
+        },
+        {
+          "day_number": 6,
+          "type": "training",
+          "name": "Core and Mobility",
+          "focus": "Abs, flexibility",
+          "exercises": [
+            {
+              "name": "Russian Twists",
+              "sets": 3,
+              "reps": "20",
+              "notes": "Keep feet elevated"
+            },
+            {
+              "name": "Leg Raises",
+              "sets": 3,
+              "reps": "15",
+              "notes": "Slow and controlled"
+            },
+            {
+              "name": "Yoga Stretch Routine",
+              "sets": 1,
+              "reps": "10 mins",
+              "notes": "Focus on breathing"
+            }
+          ],
+          "estimated_duration_mins": 30
+        },
+        {
+          "day_number": 7,
+          "type": "rest",
+          "name": "Active Recovery",
+          "focus": "Low intensity activity",
+          "exercises": [
+            {
+              "name": "Walking",
+              "sets": 1,
+              "reps": "30 mins",
+              "notes": "Light pace"
+            }
+          ],
+          "estimated_duration_mins": 30
+        }
+      ]
+    }
+  ],
+  "progress": {
+    "completed_days": [],
+    "current_week": 1,
+    "started_at": null
+  }
+}

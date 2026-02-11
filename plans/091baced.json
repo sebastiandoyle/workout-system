@@ -1,0 +1,523 @@
+{
+  "id": "091baced",
+  "created_at": "2026-02-05T18:40:34.066886",
+  "questionnaire": {
+    "goal": "build_muscle",
+    "experience": "intermediate",
+    "days_per_week": 4,
+    "equipment": "gym",
+    "duration_weeks": 4,
+    "notes": "test plan"
+  },
+  "macrocycle": {
+    "name": "4-Week Aesthetic Muscle Program",
+    "duration_weeks": 4,
+    "goal": "Build muscle size and improve aesthetics"
+  },
+  "mesocycles": [
+    {
+      "name": "Accumulation Phase",
+      "phase_type": "accumulation",
+      "focus": "Hypertrophy - Building muscle volume",
+      "weeks": [
+        1,
+        2
+      ],
+      "intensity_range": "65-75%",
+      "rep_range": "8-12",
+      "rest_seconds": "60-90",
+      "description": "High volume training to build muscle size and improve aesthetics."
+    },
+    {
+      "name": "Intensification Phase",
+      "phase_type": "intensification",
+      "focus": "Strength and muscle definition",
+      "weeks": [
+        3
+      ],
+      "intensity_range": "75-85%",
+      "rep_range": "5-8",
+      "rest_seconds": "120-180",
+      "description": "Moderate volume with increased intensity to enhance muscle definition."
+    },
+    {
+      "name": "Deload Phase",
+      "phase_type": "deload",
+      "focus": "Recovery and preparation",
+      "weeks": [
+        4
+      ],
+      "intensity_range": "50-60%",
+      "rep_range": "8-12",
+      "rest_seconds": "60",
+      "description": "Reduced volume and intensity to facilitate recovery."
+    }
+  ],
+  "microcycles": [
+    {
+      "week_number": 1,
+      "mesocycle_index": 0,
+      "theme": "Foundation",
+      "days": [
+        {
+          "day_number": 1,
+          "type": "training",
+          "name": "Upper Body Push",
+          "focus": "Chest, shoulders, triceps",
+          "exercises": [
+            {
+              "name": "Bench Press",
+              "sets": 4,
+              "reps": "10",
+              "notes": "Control the negative"
+            },
+            {
+              "name": "Overhead Press",
+              "sets": 3,
+              "reps": "12",
+              "notes": "Full range of motion"
+            }
+          ],
+          "estimated_duration_mins": 60
+        },
+        {
+          "day_number": 2,
+          "type": "rest",
+          "name": "Rest Day",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 3,
+          "type": "training",
+          "name": "Lower Body Pull",
+          "focus": "Hamstrings, glutes, lower back",
+          "exercises": [
+            {
+              "name": "Deadlift",
+              "sets": 4,
+              "reps": "8",
+              "notes": "Maintain a flat back"
+            },
+            {
+              "name": "Hamstring Curls",
+              "sets": 3,
+              "reps": "12",
+              "notes": "Slow eccentric"
+            }
+          ],
+          "estimated_duration_mins": 60
+        },
+        {
+          "day_number": 4,
+          "type": "rest",
+          "name": "Rest Day",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 5,
+          "type": "training",
+          "name": "Upper Body Pull",
+          "focus": "Back, biceps",
+          "exercises": [
+            {
+              "name": "Pull-Ups",
+              "sets": 4,
+              "reps": "10",
+              "notes": "Full range of motion"
+            },
+            {
+              "name": "Bent Over Rows",
+              "sets": 3,
+              "reps": "12",
+              "notes": "Squeeze at the top"
+            }
+          ],
+          "estimated_duration_mins": 60
+        },
+        {
+          "day_number": 6,
+          "type": "rest",
+          "name": "Rest Day",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 7,
+          "type": "training",
+          "name": "Lower Body Push",
+          "focus": "Quads, calves",
+          "exercises": [
+            {
+              "name": "Squats",
+              "sets": 4,
+              "reps": "10",
+              "notes": "Keep knees aligned"
+            },
+            {
+              "name": "Calf Raises",
+              "sets": 3,
+              "reps": "15",
+              "notes": "Pause at the top"
+            }
+          ],
+          "estimated_duration_mins": 60
+        }
+      ]
+    },
+    {
+      "week_number": 2,
+      "mesocycle_index": 0,
+      "theme": "Progression",
+      "days": [
+        {
+          "day_number": 1,
+          "type": "training",
+          "name": "Upper Body Push",
+          "focus": "Chest, shoulders, triceps",
+          "exercises": [
+            {
+              "name": "Incline Bench Press",
+              "sets": 4,
+              "reps": "10",
+              "notes": "Control the negative"
+            },
+            {
+              "name": "Dumbbell Shoulder Press",
+              "sets": 3,
+              "reps": "12",
+              "notes": "Full range of motion"
+            }
+          ],
+          "estimated_duration_mins": 60
+        },
+        {
+          "day_number": 2,
+          "type": "rest",
+          "name": "Rest Day",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 3,
+          "type": "training",
+          "name": "Lower Body Pull",
+          "focus": "Hamstrings, glutes, lower back",
+          "exercises": [
+            {
+              "name": "Romanian Deadlift",
+              "sets": 4,
+              "reps": "8",
+              "notes": "Maintain a flat back"
+            },
+            {
+              "name": "Leg Curls",
+              "sets": 3,
+              "reps": "12",
+              "notes": "Slow eccentric"
+            }
+          ],
+          "estimated_duration_mins": 60
+        },
+        {
+          "day_number": 4,
+          "type": "rest",
+          "name": "Rest Day",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 5,
+          "type": "training",
+          "name": "Upper Body Pull",
+          "focus": "Back, biceps",
+          "exercises": [
+            {
+              "name": "Lat Pulldown",
+              "sets": 4,
+              "reps": "10",
+              "notes": "Full range of motion"
+            },
+            {
+              "name": "Seated Rows",
+              "sets": 3,
+              "reps": "12",
+              "notes": "Squeeze at the top"
+            }
+          ],
+          "estimated_duration_mins": 60
+        },
+        {
+          "day_number": 6,
+          "type": "rest",
+          "name": "Rest Day",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 7,
+          "type": "training",
+          "name": "Lower Body Push",
+          "focus": "Quads, calves",
+          "exercises": [
+            {
+              "name": "Front Squats",
+              "sets": 4,
+              "reps": "10",
+              "notes": "Keep knees aligned"
+            },
+            {
+              "name": "Standing Calf Raises",
+              "sets": 3,
+              "reps": "15",
+              "notes": "Pause at the top"
+            }
+          ],
+          "estimated_duration_mins": 60
+        }
+      ]
+    },
+    {
+      "week_number": 3,
+      "mesocycle_index": 1,
+      "theme": "Intensity",
+      "days": [
+        {
+          "day_number": 1,
+          "type": "training",
+          "name": "Upper Body Push",
+          "focus": "Chest, shoulders, triceps",
+          "exercises": [
+            {
+              "name": "Bench Press",
+              "sets": 4,
+              "reps": "6",
+              "notes": "Increase weight"
+            },
+            {
+              "name": "Overhead Press",
+              "sets": 3,
+              "reps": "8",
+              "notes": "Full range of motion"
+            }
+          ],
+          "estimated_duration_mins": 60
+        },
+        {
+          "day_number": 2,
+          "type": "rest",
+          "name": "Rest Day",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 3,
+          "type": "training",
+          "name": "Lower Body Pull",
+          "focus": "Hamstrings, glutes, lower back",
+          "exercises": [
+            {
+              "name": "Deadlift",
+              "sets": 4,
+              "reps": "5",
+              "notes": "Increase weight"
+            },
+            {
+              "name": "Hamstring Curls",
+              "sets": 3,
+              "reps": "8",
+              "notes": "Slow eccentric"
+            }
+          ],
+          "estimated_duration_mins": 60
+        },
+        {
+          "day_number": 4,
+          "type": "rest",
+          "name": "Rest Day",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 5,
+          "type": "training",
+          "name": "Upper Body Pull",
+          "focus": "Back, biceps",
+          "exercises": [
+            {
+              "name": "Pull-Ups",
+              "sets": 4,
+              "reps": "5",
+              "notes": "Increase difficulty"
+            },
+            {
+              "name": "Bent Over Rows",
+              "sets": 3,
+              "reps": "8",
+              "notes": "Squeeze at the top"
+            }
+          ],
+          "estimated_duration_mins": 60
+        },
+        {
+          "day_number": 6,
+          "type": "rest",
+          "name": "Rest Day",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 7,
+          "type": "training",
+          "name": "Lower Body Push",
+          "focus": "Quads, calves",
+          "exercises": [
+            {
+              "name": "Squats",
+              "sets": 4,
+              "reps": "6",
+              "notes": "Increase weight"
+            },
+            {
+              "name": "Calf Raises",
+              "sets": 3,
+              "reps": "12",
+              "notes": "Pause at the top"
+            }
+          ],
+          "estimated_duration_mins": 60
+        }
+      ]
+    },
+    {
+      "week_number": 4,
+      "mesocycle_index": 2,
+      "theme": "Recovery",
+      "days": [
+        {
+          "day_number": 1,
+          "type": "training",
+          "name": "Upper Body Push",
+          "focus": "Chest, shoulders, triceps",
+          "exercises": [
+            {
+              "name": "Incline Bench Press",
+              "sets": 3,
+              "reps": "10",
+              "notes": "Lighter weight"
+            },
+            {
+              "name": "Dumbbell Shoulder Press",
+              "sets": 2,
+              "reps": "12",
+              "notes": "Full range of motion"
+            }
+          ],
+          "estimated_duration_mins": 45
+        },
+        {
+          "day_number": 2,
+          "type": "rest",
+          "name": "Rest Day",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 3,
+          "type": "training",
+          "name": "Lower Body Pull",
+          "focus": "Hamstrings, glutes, lower back",
+          "exercises": [
+            {
+              "name": "Romanian Deadlift",
+              "sets": 3,
+              "reps": "10",
+              "notes": "Lighter weight"
+            },
+            {
+              "name": "Leg Curls",
+              "sets": 2,
+              "reps": "12",
+              "notes": "Slow eccentric"
+            }
+          ],
+          "estimated_duration_mins": 45
+        },
+        {
+          "day_number": 4,
+          "type": "rest",
+          "name": "Rest Day",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 5,
+          "type": "training",
+          "name": "Upper Body Pull",
+          "focus": "Back, biceps",
+          "exercises": [
+            {
+              "name": "Lat Pulldown",
+              "sets": 3,
+              "reps": "10",
+              "notes": "Lighter weight"
+            },
+            {
+              "name": "Seated Rows",
+              "sets": 2,
+              "reps": "12",
+              "notes": "Squeeze at the top"
+            }
+          ],
+          "estimated_duration_mins": 45
+        },
+        {
+          "day_number": 6,
+          "type": "rest",
+          "name": "Rest Day",
+          "focus": "Recovery",
+          "exercises": [],
+          "estimated_duration_mins": 0
+        },
+        {
+          "day_number": 7,
+          "type": "training",
+          "name": "Lower Body Push",
+          "focus": "Quads, calves",
+          "exercises": [
+            {
+              "name": "Front Squats",
+              "sets": 3,
+              "reps": "10",
+              "notes": "Lighter weight"
+            },
+            {
+              "name": "Standing Calf Raises",
+              "sets": 2,
+              "reps": "15",
+              "notes": "Pause at the top"
+            }
+          ],
+          "estimated_duration_mins": 45
+        }
+      ]
+    }
+  ],
+  "progress": {
+    "completed_days": [],
+    "current_week": 1,
+    "started_at": null
+  }
+}

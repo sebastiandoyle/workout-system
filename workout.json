@@ -1,158 +1,693 @@
 {
-  "name": "Quick Test v4",
+  "name": "Bench + Dumbbells Push Burn (Upper Body)",
   "bpm": 132,
   "audio_settings": {
     "voice": "Samantha",
     "voice_rate": 155,
     "beat_volume": 0.45,
     "tone_volume": 0.5,
-    "hihat_volume": 0.3
+    "voice_provider": "elevenlabs",
+    "coach_mode": true,
+    "coach_intro_duration_sec": 5
   },
   "sections": [
     {
+      "type": "coach_intro",
+      "duration_sec": 5,
+      "text": "This is your moment. When that beat drops, you become someone new. Let's GO."
+    },
+    {
       "type": "intro",
-      "duration_beats": 24,
+      "duration_beats": 64,
       "elements": [
-        {"beat": 0, "type": "voice", "text": "Welcome to your workout."},
-        {"beat": 6, "type": "voice", "text": "Today we have 3 exercises. Push-ups, squats, and a plank hold."},
-        {"beat": 16, "type": "voice", "text": "Take a moment to warm up. Roll your shoulders. Shake out your arms."},
-        {"beat": 22, "type": "voice", "text": "Ready? Let's begin."}
+        {
+          "beat": 0,
+          "text": "Welcome to your dumbbell and bench push workout. Today is chest, shoulders, and triceps."
+        },
+        {
+          "beat": 16,
+          "text": "Grab moderate dumbbells. You should be working hard by the last few reps."
+        },
+        {
+          "beat": 32,
+          "text": "Warm up your shoulders. Roll them back, brace your core, and keep your wrists stacked."
+        },
+        {
+          "beat": 48,
+          "text": "Long breaks, but big effort. Slow control on the way down. Let's go."
+        }
       ]
     },
     {
       "type": "exercise",
-      "name": "Push-ups",
-      "exercise_number": 1,
-      "total_exercises": 3,
-      "reps": 5,
+      "name": "Dumbbell Bench Press",
+      "reps": 12,
       "phases": [
-        {"name": "down", "beats": 4, "tone_freq": 200, "voice_cue": "Down"},
-        {"name": "up", "beats": 2, "tone_freq": 400, "voice_cue": "Up"},
-        {"name": "hold", "beats": 2, "tone_freq": 0, "voice_cue": ""}
+        {
+          "name": "down",
+          "beats": 4,
+          "tone_freq": 220,
+          "voice_cue": "Down"
+        },
+        {
+          "name": "up",
+          "beats": 2,
+          "tone_freq": 440,
+          "voice_cue": "Up"
+        },
+        {
+          "name": "hold",
+          "beats": 1,
+          "tone_freq": 0,
+          "voice_cue": ""
+        }
       ],
       "intro": {
-        "duration_beats": 24,
+        "duration_beats": 16,
         "elements": [
-          {"beat": 0, "type": "voice", "text": "Exercise 1 of 3. Push-ups."},
-          {"beat": 6, "type": "voice", "text": "Get into position. Hands shoulder-width apart. Core tight."},
-          {"beat": 14, "type": "voice", "text": "Breathe in on the way down. Out on the way up."},
-          {"beat": 20, "type": "voice", "text": "3"},
-          {"beat": 21, "type": "voice", "text": "2"},
-          {"beat": 22, "type": "voice", "text": "1"},
-          {"beat": 23, "type": "voice", "text": "Go!"}
+          {
+            "beat": 0,
+            "text": "Dumbbell bench press. Lie back, feet planted, shoulder blades tucked."
+          },
+          {
+            "beat": 8,
+            "text": "Three"
+          },
+          {
+            "beat": 10,
+            "text": "Two"
+          },
+          {
+            "beat": 12,
+            "text": "One"
+          },
+          {
+            "beat": 14,
+            "text": "Go"
+          }
         ]
       },
       "form_cues": [
-        {"at_rep": 3, "text": "Halfway there!"},
-        {"at_rep": 5, "text": "Last one!"}
+        {
+          "at_rep": 6,
+          "text": "FORM."
+        },
+        {
+          "at_rep": 12,
+          "text": "PUSH through."
+        }
       ],
       "outro": {
         "duration_beats": 8,
         "elements": [
-          {"beat": 0, "type": "voice", "text": "Nice work! Push-ups complete."}
+          {
+            "beat": 0,
+            "text": "Nice. Rack the dumbbells safely."
+          }
         ]
       }
     },
     {
       "type": "rest",
-      "duration_beats": 44,
+      "duration_beats": 88,
       "elements": [
-        {"beat": 0, "type": "voice", "text": "Rest. Take 20 seconds."},
-        {"beat": 8, "type": "voice", "text": "Shake out your arms. Deep breaths."},
-        {"beat": 20, "type": "voice", "text": "Your muscles are recovering. Let your heart rate settle."},
-        {"beat": 33, "type": "voice", "text": "10 seconds. Get ready for squats."},
-        {"beat": 42, "type": "voice", "text": "Here we go."}
+        {
+          "beat": 0,
+          "text": "Long break. Breathe. Shake out your arms."
+        },
+        {
+          "beat": 22,
+          "text": "Stay tall. Relax your neck and shoulders."
+        },
+        {
+          "beat": 44,
+          "text": "Next up is incline press. Choose a weight you can control."
+        },
+        {
+          "beat": 66,
+          "text": "Set your bench to an incline. Get ready."
+        }
       ]
     },
     {
       "type": "exercise",
-      "name": "Squats",
-      "exercise_number": 2,
-      "total_exercises": 3,
-      "reps": 5,
+      "name": "Incline Dumbbell Press (Bench Incline)",
+      "reps": 10,
       "phases": [
-        {"name": "down", "beats": 4, "tone_freq": 200, "voice_cue": "Down"},
-        {"name": "up", "beats": 2, "tone_freq": 400, "voice_cue": "Up"},
-        {"name": "hold", "beats": 2, "tone_freq": 0, "voice_cue": ""}
+        {
+          "name": "down",
+          "beats": 4,
+          "tone_freq": 210,
+          "voice_cue": "Down"
+        },
+        {
+          "name": "up",
+          "beats": 2,
+          "tone_freq": 430,
+          "voice_cue": "Up"
+        },
+        {
+          "name": "hold",
+          "beats": 1,
+          "tone_freq": 0,
+          "voice_cue": ""
+        }
       ],
       "intro": {
-        "duration_beats": 24,
+        "duration_beats": 16,
         "elements": [
-          {"beat": 0, "type": "voice", "text": "Exercise 2 of 3. Squats."},
-          {"beat": 6, "type": "voice", "text": "Feet shoulder-width apart. Toes slightly out."},
-          {"beat": 12, "type": "voice", "text": "Sit back like there's a chair behind you. Keep your chest up."},
-          {"beat": 20, "type": "voice", "text": "3"},
-          {"beat": 21, "type": "voice", "text": "2"},
-          {"beat": 22, "type": "voice", "text": "1"},
-          {"beat": 23, "type": "voice", "text": "Go!"}
+          {
+            "beat": 0,
+            "text": "Incline dumbbell press. Sit back, chest up, shoulders packed."
+          },
+          {
+            "beat": 8,
+            "text": "Three"
+          },
+          {
+            "beat": 10,
+            "text": "Two"
+          },
+          {
+            "beat": 12,
+            "text": "One"
+          },
+          {
+            "beat": 14,
+            "text": "Go"
+          }
         ]
       },
       "form_cues": [
-        {"at_rep": 3, "text": "Halfway!"},
-        {"at_rep": 5, "text": "Final rep!"}
+        {
+          "at_rep": 5,
+          "text": "FORM."
+        },
+        {
+          "at_rep": 10,
+          "text": "PUSH through."
+        }
       ],
       "outro": {
         "duration_beats": 8,
         "elements": [
-          {"beat": 0, "type": "voice", "text": "Excellent! Squats done."}
+          {
+            "beat": 0,
+            "text": "Strong set. Carefully bring the dumbbells down."
+          }
         ]
       }
     },
     {
       "type": "rest",
-      "duration_beats": 44,
+      "duration_beats": 88,
       "elements": [
-        {"beat": 0, "type": "voice", "text": "Rest. 20 seconds."},
-        {"beat": 8, "type": "voice", "text": "One exercise left. You're almost there."},
-        {"beat": 20, "type": "voice", "text": "Squats work your largest muscle groups. Great for building strength."},
-        {"beat": 33, "type": "voice", "text": "10 seconds. Plank is next."},
-        {"beat": 42, "type": "voice", "text": "Let's finish strong."}
+        {
+          "beat": 0,
+          "text": "Rest. Slow breaths in through the nose, out through the mouth."
+        },
+        {
+          "beat": 22,
+          "text": "Arms should be waking up. Keep the effort high on the next one."
+        },
+        {
+          "beat": 44,
+          "text": "Next is seated dumbbell shoulder press."
+        },
+        {
+          "beat": 66,
+          "text": "Set your bench upright. Grab your dumbbells."
+        }
       ]
     },
     {
       "type": "exercise",
-      "name": "Plank",
-      "exercise_number": 3,
-      "total_exercises": 3,
-      "hold_beats": 44,
-      "phases": [{"name": "hold", "tone_freq": 300}],
+      "name": "Seated Dumbbell Shoulder Press",
+      "reps": 12,
+      "phases": [
+        {
+          "name": "down",
+          "beats": 3,
+          "tone_freq": 230,
+          "voice_cue": "Down"
+        },
+        {
+          "name": "up",
+          "beats": 2,
+          "tone_freq": 460,
+          "voice_cue": "Up"
+        },
+        {
+          "name": "hold",
+          "beats": 1,
+          "tone_freq": 0,
+          "voice_cue": ""
+        }
+      ],
       "intro": {
-        "duration_beats": 20,
+        "duration_beats": 16,
         "elements": [
-          {"beat": 0, "type": "voice", "text": "Final exercise. Plank."},
-          {"beat": 5, "type": "voice", "text": "Forearms on the ground. Body in a straight line. Breathe steadily."},
-          {"beat": 14, "type": "voice", "text": "We're holding for 20 seconds."},
-          {"beat": 16, "type": "voice", "text": "3"},
-          {"beat": 17, "type": "voice", "text": "2"},
-          {"beat": 18, "type": "voice", "text": "1"},
-          {"beat": 19, "type": "voice", "text": "Hold!"}
+          {
+            "beat": 0,
+            "text": "Seated shoulder press. Brace your core, ribs down, press overhead."
+          },
+          {
+            "beat": 8,
+            "text": "Three"
+          },
+          {
+            "beat": 10,
+            "text": "Two"
+          },
+          {
+            "beat": 12,
+            "text": "One"
+          },
+          {
+            "beat": 14,
+            "text": "Go"
+          }
         ]
       },
-      "time_calls": [
-        {"at_beat": 11, "text": "5 seconds in. Stay strong."},
-        {"at_beat": 22, "text": "10 seconds. Halfway!"},
-        {"at_beat": 33, "text": "15 seconds. Almost there!"},
-        {"at_beat": 42, "text": "3 more seconds!"},
-        {"at_beat": 44, "text": "And release!"}
+      "form_cues": [
+        {
+          "at_rep": 6,
+          "text": "FORM."
+        },
+        {
+          "at_rep": 12,
+          "text": "PUSH through."
+        }
       ],
       "outro": {
         "duration_beats": 8,
         "elements": [
-          {"beat": 2, "type": "voice", "text": "Amazing! All exercises complete."}
+          {
+            "beat": 0,
+            "text": "Nice work. Shoulders are on."
+          }
+        ]
+      }
+    },
+    {
+      "type": "rest",
+      "duration_beats": 88,
+      "elements": [
+        {
+          "beat": 0,
+          "text": "Long rest. Let your shoulders recover."
+        },
+        {
+          "beat": 22,
+          "text": "Keep your posture tall. Shake out your arms."
+        },
+        {
+          "beat": 44,
+          "text": "Next is dumbbell fly. Lighten the weight if needed."
+        },
+        {
+          "beat": 66,
+          "text": "Get set on the bench. Soft bend in the elbows."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "name": "Dumbbell Bench Fly",
+      "reps": 12,
+      "phases": [
+        {
+          "name": "down",
+          "beats": 5,
+          "tone_freq": 200,
+          "voice_cue": "Open"
+        },
+        {
+          "name": "up",
+          "beats": 2,
+          "tone_freq": 420,
+          "voice_cue": "Squeeze"
+        },
+        {
+          "name": "hold",
+          "beats": 1,
+          "tone_freq": 0,
+          "voice_cue": ""
+        }
+      ],
+      "intro": {
+        "duration_beats": 16,
+        "elements": [
+          {
+            "beat": 0,
+            "text": "Dumbbell fly. Light weight. Big stretch, then squeeze back together."
+          },
+          {
+            "beat": 8,
+            "text": "Three"
+          },
+          {
+            "beat": 10,
+            "text": "Two"
+          },
+          {
+            "beat": 12,
+            "text": "One"
+          },
+          {
+            "beat": 14,
+            "text": "Go"
+          }
+        ]
+      },
+      "form_cues": [
+        {
+          "at_rep": 6,
+          "text": "FORM."
+        },
+        {
+          "at_rep": 12,
+          "text": "PUSH through."
+        }
+      ],
+      "outro": {
+        "duration_beats": 8,
+        "elements": [
+          {
+            "beat": 0,
+            "text": "Great. Chest should be burning."
+          }
+        ]
+      }
+    },
+    {
+      "type": "rest",
+      "duration_beats": 88,
+      "elements": [
+        {
+          "beat": 0,
+          "text": "Rest. Big inhale. Let your heart rate come down."
+        },
+        {
+          "beat": 22,
+          "text": "Next is close grip press for triceps."
+        },
+        {
+          "beat": 44,
+          "text": "Keep elbows tucked. Choose a challenging weight."
+        },
+        {
+          "beat": 66,
+          "text": "Get in position on the bench."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "name": "Close-Grip Dumbbell Bench Press",
+      "reps": 10,
+      "phases": [
+        {
+          "name": "down",
+          "beats": 4,
+          "tone_freq": 215,
+          "voice_cue": "Down"
+        },
+        {
+          "name": "up",
+          "beats": 2,
+          "tone_freq": 445,
+          "voice_cue": "Up"
+        },
+        {
+          "name": "hold",
+          "beats": 1,
+          "tone_freq": 0,
+          "voice_cue": ""
+        }
+      ],
+      "intro": {
+        "duration_beats": 16,
+        "elements": [
+          {
+            "beat": 0,
+            "text": "Close grip dumbbell press. Dumbbells close together, elbows in. Hit the triceps."
+          },
+          {
+            "beat": 8,
+            "text": "Three"
+          },
+          {
+            "beat": 10,
+            "text": "Two"
+          },
+          {
+            "beat": 12,
+            "text": "One"
+          },
+          {
+            "beat": 14,
+            "text": "Go"
+          }
+        ]
+      },
+      "form_cues": [
+        {
+          "at_rep": 5,
+          "text": "FORM."
+        },
+        {
+          "at_rep": 10,
+          "text": "PUSH through."
+        }
+      ],
+      "outro": {
+        "duration_beats": 8,
+        "elements": [
+          {
+            "beat": 0,
+            "text": "Nice. Triceps should feel that."
+          }
+        ]
+      }
+    },
+    {
+      "type": "rest",
+      "duration_beats": 88,
+      "elements": [
+        {
+          "beat": 0,
+          "text": "Rest. You're doing great. Keep the quality high."
+        },
+        {
+          "beat": 22,
+          "text": "Next is overhead triceps extension."
+        },
+        {
+          "beat": 44,
+          "text": "One dumbbell is fine. Keep elbows pointing forward."
+        },
+        {
+          "beat": 66,
+          "text": "Stand tall or sit on the bench. Get ready."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "name": "Overhead Dumbbell Triceps Extension",
+      "reps": 12,
+      "phases": [
+        {
+          "name": "down",
+          "beats": 4,
+          "tone_freq": 205,
+          "voice_cue": "Down"
+        },
+        {
+          "name": "up",
+          "beats": 2,
+          "tone_freq": 425,
+          "voice_cue": "Up"
+        },
+        {
+          "name": "hold",
+          "beats": 1,
+          "tone_freq": 0,
+          "voice_cue": ""
+        }
+      ],
+      "intro": {
+        "duration_beats": 16,
+        "elements": [
+          {
+            "beat": 0,
+            "text": "Overhead triceps extension. Elbows in, core tight, full stretch behind the head."
+          },
+          {
+            "beat": 8,
+            "text": "Three"
+          },
+          {
+            "beat": 10,
+            "text": "Two"
+          },
+          {
+            "beat": 12,
+            "text": "One"
+          },
+          {
+            "beat": 14,
+            "text": "Go"
+          }
+        ]
+      },
+      "form_cues": [
+        {
+          "at_rep": 6,
+          "text": "FORM."
+        },
+        {
+          "at_rep": 12,
+          "text": "PUSH through."
+        }
+      ],
+      "outro": {
+        "duration_beats": 8,
+        "elements": [
+          {
+            "beat": 0,
+            "text": "Good. Arms should be pumped."
+          }
+        ]
+      }
+    },
+    {
+      "type": "rest",
+      "duration_beats": 88,
+      "elements": [
+        {
+          "beat": 0,
+          "text": "Rest. Long break before the finisher."
+        },
+        {
+          "beat": 22,
+          "text": "Hydrate if you need it. Roll your shoulders out."
+        },
+        {
+          "beat": 44,
+          "text": "Finisher is a shoulder burn: lateral raises."
+        },
+        {
+          "beat": 66,
+          "text": "Go lighter. This one should sting."
+        }
+      ]
+    },
+    {
+      "type": "exercise",
+      "name": "Dumbbell Lateral Raise",
+      "reps": 15,
+      "phases": [
+        {
+          "name": "up",
+          "beats": 2,
+          "tone_freq": 430,
+          "voice_cue": "Lift"
+        },
+        {
+          "name": "down",
+          "beats": 4,
+          "tone_freq": 210,
+          "voice_cue": "Lower"
+        },
+        {
+          "name": "hold",
+          "beats": 1,
+          "tone_freq": 0,
+          "voice_cue": ""
+        }
+      ],
+      "intro": {
+        "duration_beats": 16,
+        "elements": [
+          {
+            "beat": 0,
+            "text": "Lateral raises. Soft elbows. Raise to shoulder height, then slow lower."
+          },
+          {
+            "beat": 8,
+            "text": "Three"
+          },
+          {
+            "beat": 10,
+            "text": "Two"
+          },
+          {
+            "beat": 12,
+            "text": "One"
+          },
+          {
+            "beat": 14,
+            "text": "Go"
+          }
+        ]
+      },
+      "form_cues": [
+        {
+          "at_rep": 8,
+          "text": "FORM."
+        },
+        {
+          "at_rep": 15,
+          "text": "PUSH through."
+        }
+      ],
+      "outro": {
+        "duration_beats": 8,
+        "elements": [
+          {
+            "beat": 0,
+            "text": "Finisher done. That burn is earned."
+          }
         ]
       }
     },
     {
       "type": "cooldown",
-      "duration_beats": 44,
+      "duration_beats": 64,
       "elements": [
-        {"beat": 0, "type": "voice", "text": "Cooldown. Let's stretch it out."},
-        {"beat": 8, "type": "voice", "text": "Stand tall. Reach your arms up high."},
-        {"beat": 16, "type": "voice", "text": "And fold forward. Let your head hang loose."},
-        {"beat": 26, "type": "voice", "text": "Slowly roll back up."},
-        {"beat": 34, "type": "voice", "text": "You just completed a full workout. Come back tomorrow and you'll be stronger."},
-        {"beat": 42, "type": "voice", "text": "Great work today!"}
+        {
+          "beat": 0,
+          "text": "Great workout. Time to cool down. Slow breathing."
+        },
+        {
+          "beat": 16,
+          "text": "Stretch your chest on the bench edge. Open up the shoulders."
+        },
+        {
+          "beat": 32,
+          "text": "Stretch triceps overhead. Keep your ribs down."
+        },
+        {
+          "beat": 48,
+          "text": "You crushed it. Hydrate and recover."
+        }
       ]
+    }
+  ],
+  "intensity_moments": [
+    {
+      "at_percent": 25,
+      "text": "Quarter way. LOCK IN."
+    },
+    {
+      "at_percent": 50,
+      "text": "HALFWAY. No slowing down."
+    },
+    {
+      "at_percent": 75,
+      "text": "Final stretch. EVERYTHING you've got."
     }
   ]
 }

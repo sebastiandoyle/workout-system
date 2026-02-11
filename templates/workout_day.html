@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ day.name }} - Week {{ week }}</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 600px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #1a1a1a;
+            color: #fff;
+        }
+        .nav-link {
+            color: #00ff88;
+            text-decoration: none;
+            font-size: 14px;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+        .nav-link:hover {
+            text-decoration: underline;
+        }
+        .day-header {
+            margin-bottom: 25px;
+        }
+        .week-day {
+            color: #888;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+        h1 {
+            color: #00ff88;
+            margin: 0 0 5px 0;
+            font-size: 28px;
+        }
+        .focus {
+            color: #888;
+            margin: 0;
+        }
+        .phase-context {
+            background: #222;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-left: 4px solid #00ff88;
+        }
+        .phase-name {
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+        .phase-params {
+            display: flex;
+            gap: 20px;
+            font-size: 13px;
+        }
+        .phase-param {
+            display: flex;
+            flex-direction: column;
+        }
+        .phase-param .label {
+            color: #666;
+            font-size: 11px;
+            text-transform: uppercase;
+        }
+        .phase-param .value {
+            color: #00ff88;
+        }
+        .exercises {
+            background: #222;
+            border-radius: 8px;
+            overflow: hidden;
+            margin-bottom: 25px;
+        }
+        .exercises h3 {
+            padding: 15px;
+            margin: 0;
+            background: #2a2a2a;
+            font-size: 14px;
+            color: #888;
+        }
+        .exercise {
+            padding: 15px;
+            border-top: 1px solid #333;
+        }
+        .exercise:first-of-type {
+            border-top: none;
+        }
+        .exercise-name {
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        .exercise-details {
+            font-size: 14px;
+            color: #888;
+        }
+        .exercise-notes {
+            font-size: 12px;
+            color: #666;
+            margin-top: 5px;
+            font-style: italic;
+        }
+        .action-buttons {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        button {
+            width: 100%;
+            padding: 18px;
+            font-size: 18px;
+            font-weight: bold;
+            background: #00ff88;
+            color: #000;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        button:hover {
+            background: #00cc6a;
+        }
+        button:disabled {
+            background: #555;
+            color: #888;
+            cursor: wait;
+        }
+        button.secondary {
+            background: #333;
+            color: #fff;
+        }
+        button.secondary:hover {
+            background: #444;
+        }
+        button.complete {
+            background: #2d5a4a;
+            color: #00ff88;
+        }
+        button.complete:hover {
+            background: #3a6a5a;
+        }
+        #status {
+            margin-top: 20px;
+            padding: 15px;
+            border-radius: 8px;
+            background: #222;
+            border: 1px solid #333;
+            text-align: center;
+        }
+        #status.error {
+            border-color: #ff4444;
+            background: #2a1a1a;
+        }
+        #status.success {
+            border-color: #00ff88;
+            background: #1a2a1a;
+        }
+        .hidden {
+            display: none;
+        }
+        .spinner {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 2px solid #888;
+            border-top-color: #00ff88;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            margin-right: 10px;
+            vertical-align: middle;
+        }
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+        #audioSection {
+            margin-top: 20px;
+            background: #222;
+            border-radius: 8px;
+            padding: 15px;
+        }
+        #audioSection h3 {
+            margin: 0 0 15px 0;
+            font-size: 14px;
+            color: #888;
+        }
+        audio {
+            width: 100%;
+        }
+        .download-btn {
+            margin-top: 10px;
+            font-size: 14px;
+            padding: 12px;
+        }
+        .completed-badge {
+            background: #1a2a1a;
+            border: 2px solid #00ff88;
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .completed-badge .icon {
+            font-size: 40px;
+            margin-bottom: 10px;
+        }
+        .completed-badge .text {
+            color: #00ff88;
+            font-weight: 600;
+        }
+        .voice-select {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .voice-select label {
+            color: #888;
+            font-size: 14px;
+        }
+        .voice-select select {
+            flex: 1;
+            padding: 10px 15px;
+            font-size: 14px;
+            font-family: inherit;
+            border: 2px solid #333;
+            border-radius: 8px;
+            background: #222;
+            color: #fff;
+            cursor: pointer;
+        }
+        .voice-select select:focus {
+            outline: none;
+            border-color: #00ff88;
+        }
+    </style>
+</head>
+<body>
+    <a href="/plan/calendar" class="nav-link">← Back to Calendar</a>
+
+    <div class="day-header">
+        <div class="week-day">Week {{ week }}, Day {{ day_num }}</div>
+        <h1>{{ day.name }}</h1>
+        <p class="focus">{{ day.focus }}</p>
+    </div>
+
+    {% if is_completed %}
+    <div class="completed-badge">
+        <div class="icon">✓</div>
+        <div class="text">Workout Completed</div>
+    </div>
+    {% endif %}
+
+    <div class="phase-context">
+        <div class="phase-name">{{ mesocycle.name }}</div>
+        <div class="phase-params">
+            <div class="phase-param">
+                <span class="label">Intensity</span>
+                <span class="value">{{ mesocycle.intensity_range }}</span>
+            </div>
+            <div class="phase-param">
+                <span class="label">Reps</span>
+                <span class="value">{{ mesocycle.rep_range }}</span>
+            </div>
+            <div class="phase-param">
+                <span class="label">Rest</span>
+                <span class="value">{{ mesocycle.rest_seconds }}s</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="exercises">
+        <h3>Exercises</h3>
+        {% for exercise in day.exercises %}
+        <div class="exercise">
+            <div class="exercise-name">{{ exercise.name }}</div>
+            <div class="exercise-details">{{ exercise.sets }} sets × {{ exercise.reps }} reps</div>
+            {% if exercise.notes %}
+            <div class="exercise-notes">{{ exercise.notes }}</div>
+            {% endif %}
+        </div>
+        {% endfor %}
+    </div>
+
+    <div class="action-buttons">
+        <div class="voice-select">
+            <label>Voice:</label>
+            <select id="voiceProvider">
+                <option value="elevenlabs" selected>ElevenLabs (Premium)</option>
+                <option value="samantha">Samantha (macOS)</option>
+            </select>
+        </div>
+
+        <button id="startBtn" onclick="startWorkout()">
+            {% if is_completed %}Replay Workout{% else %}Start Workout{% endif %}
+        </button>
+
+        {% if not is_completed %}
+        <button class="complete" id="completeBtn" onclick="completeWorkout()">
+            Mark as Complete
+        </button>
+        {% endif %}
+    </div>
+
+    <div id="status" class="hidden"></div>
+
+    <div id="audioSection" class="hidden">
+        <h3>Audio Workout</h3>
+        <audio id="player" controls>
+            <source id="audioSource" src="" type="audio/mpeg">
+        </audio>
+        <button class="secondary download-btn" onclick="download()">Download MP3</button>
+    </div>
+
+    <script>
+        const week = {{ week }};
+        const dayNum = {{ day_num }};
+
+        async function startWorkout() {
+            const btn = document.getElementById('startBtn');
+            const status = document.getElementById('status');
+            const audioSection = document.getElementById('audioSection');
+            const player = document.getElementById('player');
+            const audioSource = document.getElementById('audioSource');
+            const voiceProvider = document.getElementById('voiceProvider').value;
+
+            btn.disabled = true;
+            btn.textContent = 'Generating...';
+            status.className = '';
+            status.innerHTML = '<span class="spinner"></span>Generating audio workout...';
+
+            try {
+                const response = await fetch(`/plan/start/${week}/${dayNum}`, {
+                    method: 'POST',
+                    headers: {'Content-Type': 'application/json'},
+                    body: JSON.stringify({voice_provider: voiceProvider})
+                });
+
+                const data = await response.json();
+
+                if (data.error) {
+                    status.className = 'error';
+                    status.innerHTML = 'Error: ' + data.error;
+                } else {
+                    status.className = 'success hidden';
+
+                    // Show audio player with cache-busting
+                    audioSource.src = '/audio?' + Date.now();
+                    player.load();
+                    audioSection.className = '';
+
+                    // Auto-play
+                    player.play();
+                }
+            } catch (err) {
+                status.className = 'error';
+                status.innerHTML = 'Error: ' + err.message;
+            }
+
+            btn.disabled = false;
+            btn.textContent = '{% if is_completed %}Replay Workout{% else %}Start Workout{% endif %}';
+        }
+
+        async function completeWorkout() {
+            const btn = document.getElementById('completeBtn');
+            const status = document.getElementById('status');
+
+            btn.disabled = true;
+            btn.textContent = 'Saving...';
+
+            try {
+                const response = await fetch(`/plan/complete/${week}/${dayNum}`, {
+                    method: 'POST'
+                });
+
+                const data = await response.json();
+
+                if (data.error) {
+                    status.className = 'error';
+                    status.innerHTML = 'Error: ' + data.error;
+                    btn.disabled = false;
+                    btn.textContent = 'Mark as Complete';
+                } else {
+                    // Redirect to calendar
+                    window.location.href = '/plan/calendar';
+                }
+            } catch (err) {
+                status.className = 'error';
+                status.innerHTML = 'Error: ' + err.message;
+                btn.disabled = false;
+                btn.textContent = 'Mark as Complete';
+            }
+        }
+
+        function download() {
+            window.location.href = '/download?' + Date.now();
+        }
+    </script>
+</body>
+</html>

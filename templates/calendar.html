@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ plan.macrocycle.name }} - Workout Plan</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background: #1a1a1a;
+            color: #fff;
+        }
+        .nav-links {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        .nav-link {
+            color: #00ff88;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        .nav-link:hover {
+            text-decoration: underline;
+        }
+        .nav-link.danger {
+            color: #ff6666;
+        }
+        h1 {
+            color: #00ff88;
+            margin-bottom: 5px;
+            font-size: 28px;
+        }
+        .goal {
+            color: #888;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+        .progress-section {
+            background: #222;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 25px;
+        }
+        .progress-bar {
+            height: 8px;
+            background: #333;
+            border-radius: 4px;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+        .progress-bar .fill {
+            height: 100%;
+            background: linear-gradient(90deg, #00ff88, #00cc6a);
+            transition: width 0.3s ease;
+        }
+        .progress-stats {
+            display: flex;
+            justify-content: space-between;
+            font-size: 14px;
+            color: #888;
+        }
+        .progress-stats .current {
+            color: #00ff88;
+        }
+        .phase-indicator {
+            background: #222;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 25px;
+            border-left: 4px solid #00ff88;
+        }
+        .phase-indicator .phase-name {
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        .phase-indicator .phase-focus {
+            font-size: 14px;
+            color: #888;
+        }
+        .phase-indicator .phase-params {
+            font-size: 12px;
+            color: #666;
+            margin-top: 8px;
+        }
+        .phase-indicator .phase-params span {
+            margin-right: 15px;
+        }
+        .calendar {
+            background: #222;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .week-header {
+            display: grid;
+            grid-template-columns: 80px repeat(7, 1fr);
+            background: #2a2a2a;
+            padding: 10px 0;
+            font-size: 12px;
+            color: #888;
+            text-align: center;
+        }
+        .week-row {
+            display: grid;
+            grid-template-columns: 80px repeat(7, 1fr);
+            border-top: 1px solid #333;
+        }
+        .week-label {
+            padding: 15px 10px;
+            font-size: 13px;
+            color: #888;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .week-label.current {
+            color: #00ff88;
+            font-weight: 600;
+        }
+        .day-cell {
+            padding: 10px;
+            text-align: center;
+            border-left: 1px solid #333;
+            min-height: 70px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+        .day-cell:hover {
+            background: #2a2a2a;
+        }
+        .day-cell.rest {
+            background: #1f1f1f;
+            cursor: default;
+        }
+        .day-cell.rest:hover {
+            background: #1f1f1f;
+        }
+        .day-cell.completed {
+            background: #1a2a1a;
+        }
+        .day-cell.today {
+            border: 2px solid #00ff88;
+        }
+        .day-icon {
+            font-size: 20px;
+            margin-bottom: 4px;
+        }
+        .day-name {
+            font-size: 11px;
+            color: #888;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+            max-width: 100%;
+        }
+        .day-cell.completed .day-name {
+            color: #00ff88;
+        }
+        .legend {
+            display: flex;
+            gap: 20px;
+            margin-top: 15px;
+            font-size: 12px;
+            color: #888;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+        .legend-icon {
+            font-size: 14px;
+        }
+        .mesocycle-timeline {
+            display: flex;
+            margin-bottom: 20px;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        .mesocycle-block {
+            flex: 1;
+            padding: 8px;
+            text-align: center;
+            font-size: 11px;
+            color: #fff;
+            opacity: 0.6;
+        }
+        .mesocycle-block.active {
+            opacity: 1;
+        }
+        .mesocycle-block.accumulation {
+            background: #2d5a4a;
+        }
+        .mesocycle-block.intensification {
+            background: #5a4a2d;
+        }
+        .mesocycle-block.realization {
+            background: #5a2d4a;
+        }
+        .mesocycle-block.deload {
+            background: #3a3a3a;
+        }
+        .mesocycle-block {
+            cursor: pointer;
+            transition: opacity 0.2s;
+        }
+        .mesocycle-block:hover {
+            opacity: 0.9;
+        }
+        /* Phase color-coding for day cells */
+        .day-cell.phase-accumulation {
+            border-left: 5px solid #2d5a4a;
+            background: linear-gradient(90deg, rgba(45,90,74,0.15) 0%, transparent 40%);
+        }
+        .day-cell.phase-intensification {
+            border-left: 5px solid #5a4a2d;
+            background: linear-gradient(90deg, rgba(90,74,45,0.15) 0%, transparent 40%);
+        }
+        .day-cell.phase-realization {
+            border-left: 5px solid #5a2d4a;
+            background: linear-gradient(90deg, rgba(90,45,74,0.15) 0%, transparent 40%);
+        }
+        .day-cell.phase-deload {
+            border-left: 5px solid #3a3a3a;
+            background: linear-gradient(90deg, rgba(58,58,58,0.15) 0%, transparent 40%);
+        }
+        /* Scrollable calendar for long plans */
+        .calendar {
+            max-height: 500px;
+            overflow-y: auto;
+        }
+        .week-header {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+        /* Phase legend */
+        .phase-legend {
+            display: flex;
+            gap: 15px;
+            margin-top: 10px;
+            flex-wrap: wrap;
+        }
+        .phase-legend-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            font-size: 12px;
+            color: #888;
+        }
+        .phase-legend-color {
+            width: 12px;
+            height: 12px;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav-links">
+        <a href="/" class="nav-link">← Quick Workout</a>
+        <a href="/plan/new" class="nav-link danger">New Plan</a>
+    </div>
+
+    <h1>{{ plan.macrocycle.name }}</h1>
+    <p class="goal">{{ plan.macrocycle.goal }}</p>
+
+    <div class="progress-section">
+        <div class="progress-bar">
+            <div class="fill" style="width: {{ progress_percent }}%"></div>
+        </div>
+        <div class="progress-stats">
+            <span>Week <span class="current">{{ current_week }}</span> of {{ plan.macrocycle.duration_weeks }}</span>
+            <span>{{ completed_count }} / {{ total_training_days }} workouts completed</span>
+        </div>
+    </div>
+
+    <div class="mesocycle-timeline">
+        {% for meso in plan.mesocycles %}
+        <div class="mesocycle-block {{ meso.phase_type }} {% if current_week in meso.weeks %}active{% endif %}"
+             style="flex: {{ meso.weeks|length }};"
+             onclick="showPhase({{ loop.index0 }})">
+            {{ meso.name | replace(' Phase', '') }}
+        </div>
+        {% endfor %}
+    </div>
+
+    <div class="phase-indicator">
+        <div class="phase-name">{{ current_mesocycle.name }}</div>
+        <div class="phase-focus">{{ current_mesocycle.focus }}</div>
+        <div class="phase-params">
+            <span>Intensity: {{ current_mesocycle.intensity_range }}</span>
+            <span>Reps: {{ current_mesocycle.rep_range }}</span>
+            <span>Rest: {{ current_mesocycle.rest_seconds }}s</span>
+        </div>
+    </div>
+
+    <div class="calendar">
+        <div class="week-header">
+            <div></div>
+            <div>Mon</div>
+            <div>Tue</div>
+            <div>Wed</div>
+            <div>Thu</div>
+            <div>Fri</div>
+            <div>Sat</div>
+            <div>Sun</div>
+        </div>
+
+        {% for week in plan.microcycles %}
+        <div class="week-row">
+            <div class="week-label {% if week.week_number == current_week %}current{% endif %}">
+                Week {{ week.week_number }}
+            </div>
+            {% for day in week.days %}
+            <div class="day-cell {% if day.type == 'rest' %}rest{% endif %} {% if [week.week_number, day.day_number] in completed_days %}completed{% endif %} {% if week.week_number == current_week and day.day_number == suggested_day %}today{% endif %}"
+                 data-week="{{ week.week_number }}"
+                 {% if day.type == 'training' %}
+                 onclick="window.location.href='/plan/day/{{ week.week_number }}/{{ day.day_number }}'"
+                 {% endif %}>
+                <div class="day-icon">
+                    {% if [week.week_number, day.day_number] in completed_days %}
+                    ✓
+                    {% elif day.type == 'rest' %}
+                    R
+                    {% elif week.week_number == current_week and day.day_number == suggested_day %}
+                    ●
+                    {% else %}
+                    ○
+                    {% endif %}
+                </div>
+                <div class="day-name">
+                    {% if day.type == 'training' %}{{ day.name | truncate(12, True) }}{% else %}Rest{% endif %}
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+        {% endfor %}
+    </div>
+
+    <div class="legend">
+        <div class="legend-item">
+            <span class="legend-icon">✓</span>
+            <span>Completed</span>
+        </div>
+        <div class="legend-item">
+            <span class="legend-icon">●</span>
+            <span>Next Up</span>
+        </div>
+        <div class="legend-item">
+            <span class="legend-icon">○</span>
+            <span>Upcoming</span>
+        </div>
+        <div class="legend-item">
+            <span class="legend-icon">R</span>
+            <span>Rest Day</span>
+        </div>
+    </div>
+
+    <div class="phase-legend">
+        <div class="phase-legend-item">
+            <div class="phase-legend-color" style="background: #2d5a4a;"></div>
+            <span>Accumulation</span>
+        </div>
+        <div class="phase-legend-item">
+            <div class="phase-legend-color" style="background: #5a4a2d;"></div>
+            <span>Intensification</span>
+        </div>
+        <div class="phase-legend-item">
+            <div class="phase-legend-color" style="background: #5a2d4a;"></div>
+            <span>Realization</span>
+        </div>
+        <div class="phase-legend-item">
+            <div class="phase-legend-color" style="background: #3a3a3a;"></div>
+            <span>Deload</span>
+        </div>
+    </div>
+
+    <script>
+        const phases = {{ plan.mesocycles | tojson }};
+
+        // Build week-to-phase mapping
+        const weekToPhase = {};
+        phases.forEach(phase => {
+            phase.weeks.forEach(week => {
+                weekToPhase[week] = phase.phase_type;
+            });
+        });
+
+        // Apply phase classes to day cells on load
+        document.querySelectorAll('.day-cell[data-week]').forEach(cell => {
+            const week = parseInt(cell.dataset.week);
+            const phaseType = weekToPhase[week];
+            if (phaseType) {
+                cell.classList.add('phase-' + phaseType);
+            }
+        });
+
+        function showPhase(index) {
+            const phase = phases[index];
+            document.querySelector('.phase-name').textContent = phase.name;
+            document.querySelector('.phase-focus').textContent = phase.focus;
+            document.querySelector('.phase-params').innerHTML =
+                '<span>Intensity: ' + phase.intensity_range + '</span>' +
+                '<span>Reps: ' + phase.rep_range + '</span>' +
+                '<span>Rest: ' + phase.rest_seconds + 's</span>';
+
+            // Update active state on timeline blocks
+            document.querySelectorAll('.mesocycle-block').forEach((block, i) => {
+                block.classList.toggle('active', i === index);
+            });
+
+            // Update phase indicator border color
+            const phaseIndicator = document.querySelector('.phase-indicator');
+            const colors = {
+                'accumulation': '#2d5a4a',
+                'intensification': '#5a4a2d',
+                'realization': '#5a2d4a',
+                'deload': '#3a3a3a'
+            };
+            phaseIndicator.style.borderLeftColor = colors[phase.phase_type] || '#00ff88';
+        }
+    </script>
+</body>
+</html>
