@@ -7,7 +7,7 @@
 **Hardcoded ElevenLabs API Key:**
 - Issue: Live API key exposed in source code as default fallback
 - Files: `generate.py` line 28
-- Code: `ELEVENLABS_API_KEY = os.environ.get('ELEVENLABS_API_KEY', 'sk_9399f9cef850c3713607d6fc7a1b5d30114011f1407ee146')`
+- Code: `ELEVENLABS_API_KEY = os.environ.get('ELEVENLABS_API_KEY', '')`
 - Impact: Key is publicly visible in git history; anyone with repo access can make API calls
 - Fix approach: Remove hardcoded default, require explicit environment variable; audit this key for compromise
 

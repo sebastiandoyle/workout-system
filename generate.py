@@ -27,7 +27,7 @@ from industrial import (
 CLIPS_DIR = "clips"
 
 # ElevenLabs API credentials
-ELEVENLABS_API_KEY = os.environ.get('ELEVENLABS_API_KEY', 'sk_9399f9cef850c3713607d6fc7a1b5d30114011f1407ee146')
+ELEVENLABS_API_KEY = os.environ.get('ELEVENLABS_API_KEY', '')
 ELEVENLABS_VOICE_ID = "84yuFV7fIwwRDBkdW7At"
 
 def generate_voice_clip_elevenlabs(text, output_path):

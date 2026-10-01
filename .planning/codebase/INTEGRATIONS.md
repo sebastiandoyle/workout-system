@@ -96,7 +96,7 @@
 
 **Secrets location:**
 - Environment variables only
-- Hardcoded fallback: `ELEVENLABS_API_KEY` defaults to `sk_9399f9cef850c3713607d6fc7a1b5d30114011f1407ee146` if env var missing
+- Hardcoded fallback: `ELEVENLABS_API_KEY` defaults to `[REDACTED: revoke this key]` if env var missing
   - **Security concern**: Exposed API key in source code
 
 ## Webhooks & Callbacks
